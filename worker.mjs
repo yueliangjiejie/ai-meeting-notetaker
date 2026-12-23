@@ -19,6 +19,9 @@
 // and audio worklets). A missing manifest or an unmapped route fails open: no
 // script-src is sent for that response, with a console note so the gap is
 // observable.
+import { handleContact } from "./backend/contact.mjs";
+import { handleEventPost as handleEvent } from "./backend/events.mjs";
+
 const cspManifestCache = new WeakMap();
 
 // The site's analytics report through its own Content-Security-Policy. A
@@ -196,13 +199,79 @@ async function retainedStyle(request, response, env, ctx) {
   return response;
 }
 
+// ---- The site's own API -----------------------------------------------------
+// Two endpoints the pages' own code calls. The contact form stores a message
+// in D1 (table shipsite_contact_messages); the page-measurement kit posts
+// aggregate counts (shipsite_events — no visitor identifiers kept). A visitor
+// who opens either address in a browser is redirected to the site, never
+// shown raw JSON or an error page.
+
+function apiJson(body, status = 200) {
+  return new Response(JSON.stringify(body), {
+    status,
+    headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" },
+  });
+}
+
+const apiRateBuckets = new Map();
+function apiAllowed(kind, request, limit, windowMs) {
+  const visitor =
+    request.headers.get("x-shipsite-qa-visit") || request.headers.get("cf-connecting-ip") || "anon";
+  const key = `${kind}:${visitor}`;
+  const now = Date.now();
+  const bucket = apiRateBuckets.get(key);
+  if (!bucket || bucket.reset < now) {
+    if (apiRateBuckets.size > 5000) apiRateBuckets.clear();
+    apiRateBuckets.set(key, { count: 1, reset: now + windowMs });
+    return true;
+  }
+  bucket.count += 1;
+  return bucket.count <= limit;
+}
+
+async function siteApi(request, env, pathname) {
+  if (request.method !== "POST") {
+    const back = pathname.endsWith("contact") ? "/contact/" : "/";
+    return Response.redirect(new URL(back, request.url).href, 302);
+  }
+  const kind = pathname.endsWith("contact") ? "contact" : "events";
+  if (!apiAllowed(kind, request, kind === "contact" ? 10 : 400, 3600_000)) {
+    return apiJson({ ok: false, error: "rate_limited" }, 429);
+  }
+  try {
+    return kind === "contact" ? await handleContact(request, env) : await handleEvent(request, env);
+  } catch (error) {
+    console.warn(`site-api:${kind}: ${error && error.message ? error.message : error}`);
+    return apiJson({ ok: false, error: "storage_unavailable" }, 503);
+  }
+}
+
 export default {
   async fetch(request, env, ctx) {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const canonical = publicHostRedirect(request, env);
     if (canonical) return Response.redirect(canonical, 308);
-    const response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
+    const requestUrl = new URL(request.url);
+    if (requestUrl.pathname === "/api/_site/contact" || requestUrl.pathname === "/api/_site/events") {
+      return siteApi(request, env, requestUrl.pathname);
+    }
+    let response;
+    if (requestUrl.pathname.startsWith("/onnx/")) {
+      // The speech engine's pinned binary ships in parts under /onnx/ (see
+      // scripts/onnx-runtime.mjs). The assets layer gives .mjs/.json files no
+      // useful Content-Type, and the parts are joined by page code, so set
+      // types and caching here; security headers below still apply.
+      const asset = await env.ASSETS.fetch(request);
+      const assetHeaders = new Headers(asset.headers);
+      if (requestUrl.pathname.endsWith(".mjs")) assetHeaders.set("Content-Type", "text/javascript; charset=utf-8");
+      else if (requestUrl.pathname.endsWith(".json")) assetHeaders.set("Content-Type", "application/json; charset=utf-8");
+      else assetHeaders.set("Content-Type", "application/octet-stream");
+      assetHeaders.set("Cache-Control", requestUrl.pathname.includes(".part-") ? "public, max-age=31536000, immutable" : "public, max-age=3600");
+      response = new Response(asset.body, { status: asset.status, headers: assetHeaders });
+    } else {
+      response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
+    }
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);
     if (cacheControl) headers.set("Cache-Control", cacheControl);

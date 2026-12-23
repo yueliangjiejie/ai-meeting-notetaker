@@ -1,1 +1,8 @@
-{}
+{
+  "/brand/logo.svg": {
+    "src": "/images/derived/share/brand/logo.fca71918.1200x630.png",
+    "width": 1200,
+    "height": 630,
+    "sha": "fca719185c1460233066771f1e07dc601e82adcf47891a54cec56afecfbf8b90"
+  }
+}

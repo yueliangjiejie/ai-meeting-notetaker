@@ -1,1 +1,38 @@
-{}
+{
+  "/images/meeting-rhythm.png": {
+    "width": 1440,
+    "height": 480,
+    "variants": [
+      {
+        "src": "/images/derived/meeting-rhythm.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/meeting-rhythm.w960.avif",
+        "width": 960,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/meeting-rhythm.w1440.avif",
+        "width": 1440,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/meeting-rhythm.w480.webp",
+        "width": 480,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/meeting-rhythm.w960.webp",
+        "width": 960,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/meeting-rhythm.w1440.webp",
+        "width": 1440,
+        "format": "webp"
+      }
+    ]
+  }
+}
