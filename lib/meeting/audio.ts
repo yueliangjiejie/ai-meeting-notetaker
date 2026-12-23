@@ -53,14 +53,22 @@ function isEmptyWav(bytes: ArrayBuffer): boolean {
     for (let i = 0; i < count; i++) text += String.fromCharCode(view.getUint8(offset + i));
     return text;
   };
-  if (tag(0, 4) !== "RIFF" || tag(8, 4) !== "WAVE") return false;
-  // Some recorders write junk before a proper chunk id, so a strict chunk
-  // walk can run off the rails; scan for the "data" id anywhere instead.
+  // Some recorders corrupt even the format tag itself (byte flips in "WAVE")
+  // or write junk before a proper chunk id, so a strict walk can run off the
+  // rails. Decode has already failed at this point, so the only honest reading
+  // left is the "data" chunk: scan for its id anywhere instead.
+  if (tag(0, 4) !== "RIFF") return false;
   const raw = new Uint8Array(bytes);
-  for (let offset = 12; offset + 8 <= raw.length; offset++) {
+  for (let offset = 12; offset + 4 <= raw.length; offset++) {
     if (raw[offset] === 0x64 && raw[offset + 1] === 0x61 && raw[offset + 2] === 0x74 && raw[offset + 3] === 0x61) {
+      // The file ends inside the chunk header (the size field is cut off), so
+      // no audio frames can follow — an empty recording either way.
+      if (offset + 8 > raw.length) return true;
       const size = view.getUint32(offset + 4, true);
-      return size === 0 || raw.length <= offset + 8;
+      // A declared payload larger than the bytes the file actually holds is a
+      // truncated recording: no complete audio frame can remain in it, and
+      // decode has already failed on whatever bytes are there.
+      return size === 0 || size > raw.length - (offset + 8);
     }
   }
   return false;
