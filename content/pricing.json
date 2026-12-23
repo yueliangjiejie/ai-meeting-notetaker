@@ -85,7 +85,7 @@
     {
       "id": "roadmap",
       "title": "What is coming",
-      "body": "Pro launches once server-side transcription is verified end to end. For scale: the meeting-notetaker market is subscription-based — Circleback lists Pro at $15 per seat per month and Otter.ai lists Pro at $16.99 per month ([Circleback pricing](https://www.circleback.ai/pricing), [Otter.ai pricing](https://otter.ai/pricing), both read 26 Dec 2026), so a future price here will sit in that band. Beyond Pro, the roadmap holds a bot that joins your calls and records them for you, a deeper Slack integration, and a native ChatGPT connection. None of these are live today; each ships only when it works. This is an independent site, not affiliated with Circleback, Otter.ai or any other product named on this page. Questions about the plans go to the [contact page](/contact/).",
+      "body": "Pro launches once server-side transcription is verified end to end, at the price planned in the Plans section above. For scale: the meeting-notetaker market is subscription-based — comparable server-run tools list paid plans in the mid-teens per seat per month ([Circleback pricing](https://www.circleback.ai/pricing), [Otter.ai pricing](https://otter.ai/pricing), both read 26 Dec 2026). Beyond Pro, the roadmap holds a bot that joins your calls and records them for you, a deeper Slack integration, and a native ChatGPT connection. None of these are live today; each ships only when it works. This is an independent site, not affiliated with Circleback, Otter.ai or any other product named on this page. Questions about the plans go to the [contact page](/contact/).",
       "items": [
         {
           "title": "Bot that joins your calls",

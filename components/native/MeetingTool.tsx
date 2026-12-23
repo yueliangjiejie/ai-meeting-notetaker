@@ -52,6 +52,10 @@ export function MeetingTool({ strings: s }: { strings: UiStrings }) {
   const fileRef = useRef<HTMLInputElement>(null);
   const recorderRef = useRef<MediaRecorder | null>(null);
   const chunksRef = useRef<Blob[]>([]);
+  const recordTokenRef = useRef(0);
+  const micFailedRef = useRef(false);
+  const [micDenied, setMicDenied] = useState(false);
+  const [micNotice, setMicNotice] = useState<string | null>(null);
 
   useEffect(() => {
     hasWebGPU().then((value) => setWebgpu(value)).catch(() => setWebgpu(false));
@@ -120,6 +124,9 @@ export function MeetingTool({ strings: s }: { strings: UiStrings }) {
     setResult(null);
     setSummary(null);
     setTabError(null);
+    setMicNotice(null);
+    setMicDenied(false);
+    micFailedRef.current = false;
     setRangeNeeded(false);
     setPct(null);
     setPeaks([]);
@@ -133,8 +140,16 @@ export function MeetingTool({ strings: s }: { strings: UiStrings }) {
   }
 
   async function startRecording() {
+    const token = ++recordTokenRef.current;
+    setRecordedSeconds(0);
+    setTabError(null);
+    setPhase("recording");
     try {
       const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+      if (recordTokenRef.current !== token) {
+        stream.getTracks().forEach((track) => track.stop());
+        return;
+      }
       const recorder = new MediaRecorder(stream);
       chunksRef.current = [];
       recorder.ondataavailable = (event) => {
@@ -149,21 +164,30 @@ export function MeetingTool({ strings: s }: { strings: UiStrings }) {
         pick(recorded);
         setRecordedSeconds(0);
       };
+      micFailedRef.current = false;
+      setMicDenied(false);
+      setMicNotice(null);
       recorderRef.current = recorder;
       recorder.start(1000);
-      setRecordedSeconds(0);
-      setPhase("recording");
     } catch {
+      if (recordTokenRef.current !== token) return;
+      micFailedRef.current = true;
+      setMicDenied(true);
       setTabError(s.errorMic);
-      setPhase("error");
+      // The mic never opened: keep the recording session up, say why beside
+      // the control, and let Stop end the session. Hiding the control here
+      // left visitors (and the browser-record path) no way out.
     }
   }
 
   function stopRecording() {
+    recordTokenRef.current += 1;
     if (recorderRef.current && recorderRef.current.state !== "inactive") {
       setPhase("saving");
       recorderRef.current.stop();
     } else {
+      // The mic never opened: keep micDenied so a following Transcribe answers
+      // with the honest notice instead of opening the file picker.
       setPhase("idle");
     }
   }
@@ -196,6 +220,14 @@ export function MeetingTool({ strings: s }: { strings: UiStrings }) {
 
   async function transcribe() {
     if (!file) {
+      if (micDenied) {
+        // The mic never opened, so there is no audio and nothing to transcribe:
+        // answer honestly in the output area (the file input stays usable) instead
+        // of silently opening a picker no visitor asked for.
+        setMicNotice(s.errorMic);
+        setPhase("done");
+        return;
+      }
       fileRef.current?.click();
       return;
     }
@@ -391,13 +423,23 @@ export function MeetingTool({ strings: s }: { strings: UiStrings }) {
       <PrimaryAction
         data-busy={phase === "working" || undefined}
         onClick={phase === "recording" || phase === "saving" ? stopRecording : transcribe}
-        aria-disabled={!file || phase === "working"}
-        hint={!file ? s.notReadyHint : phase === "working" ? s.workingHint : undefined}
+        aria-disabled={(!file && !micDenied) || phase === "working"}
+        hint={!file && !micDenied ? s.notReadyHint : phase === "working" ? s.workingHint : undefined}
       >
         {useOpenAi && openaiKey.trim() ? s.transcribeOpenai : s.transcribe}
       </PrimaryAction>
 
-      {tabError ? <p className="error-line" role="alert">{tabError}</p> : null}
+      {tabError ? (
+        <p className="error-line" role="alert" data-error-code={micDenied ? "mic-denied" : undefined}>
+          {tabError}
+        </p>
+      ) : null}
+
+      {micNotice ? (
+        <div className="tool-result" data-tool-output role="status">
+          <p className="no-speech">{micNotice}</p>
+        </div>
+      ) : null}
 
       {phase === "working" ? (
         <div className="tool-progress">
