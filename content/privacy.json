@@ -1,0 +1,49 @@
+{
+  "title": "Privacy Policy – AI Meeting Notetaker",
+  "description": "How AI Meeting Notetaker handles your recordings: browser transcription on your own device, no uploads, and an OpenAI key you keep yourself.",
+  "h1": "Privacy Policy",
+  "heroText": "AI Meeting Notetaker was built so that your meeting audio never has to leave your device. This page says exactly where each part of your data goes, and what stays behind.",
+  "ctas": [
+    {
+      "label": "Transcribe a meeting now",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "your-audio",
+      "title": "Your audio stays on your device",
+      "body": "Transcription runs in your browser, on your own machine. When you upload audio or record in the browser, the file is processed locally and is never transmitted to us. We do not operate an upload server, so there is no copy of your recording to store, share or lose."
+    },
+    {
+      "id": "your-openai-key",
+      "title": "Your OpenAI key",
+      "body": "If you add your own OpenAI key to generate a meeting summary with a language model, the key is saved only in your browser's local storage on your device. Requests that use it go directly from your browser to OpenAI. Our server never sees the key, the transcript or the summary, and we never bill you for OpenAI usage."
+    },
+    {
+      "id": "your-slack-messages",
+      "title": "Sending notes to Slack",
+      "body": "When you send meeting notes to a Slack channel, your browser posts the message straight to the Slack webhook address you entered. We do not relay, log or store that message."
+    },
+    {
+      "id": "no-accounts",
+      "title": "No accounts, no profiles",
+      "body": "The tool works without a sign-up. We have no account database, so there is no profile of you to build, sell or hand over. If you clear your browser storage, everything the tool saved on your device is gone, including your key."
+    },
+    {
+      "id": "questions",
+      "title": "Questions",
+      "body": "If anything on this page is unclear, or a transcript shows speaker labels that suggest something went wrong with your data, write to us through the contact page and we will answer plainly."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Privacy Policy – AI Meeting Notetaker",
+    "publisher": {
+      "@type": "Organization",
+      "name": "AI Meeting Notetaker"
+    }
+  }
+}

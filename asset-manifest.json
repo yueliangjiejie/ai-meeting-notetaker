@@ -1,0 +1,10 @@
+{
+  "available": [
+    "/images/entities/plan-where.svg",
+    "/images/entities/plan-length.svg",
+    "/images/entities/plan-history.svg",
+    "/images/entities/plan-notes.svg",
+    "/images/entities/plan-handoff.svg"
+  ],
+  "missing": []
+}

@@ -1,0 +1,175 @@
+{
+  "title": "Pricing – AI Meeting Notetaker",
+  "description": "Everything is free today: in-browser meeting transcription, AI meeting notes and action items, Slack and ChatGPT handoffs. A Pro plan is coming — join the waitlist.",
+  "h1": "Simple pricing, generous free plan",
+  "heroText": "Every feature that exists today is free, because the work happens in your browser and costs nothing to run. A Pro plan is planned for visitors who want meetings transcribed on fast servers instead of their own laptop — it is not live yet, so there is no price on this page and nothing to buy. Join the waitlist and you will hear first.",
+  "ctas": [
+    {
+      "label": "Use the free tool",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Contact us",
+      "href": "/contact/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "Plans",
+      "body": "One plan you can use right now, and one that is on its way.",
+      "items": [
+        {
+          "title": "Pro",
+          "body": "Coming soon — planned at $15/month or $150/year. When it opens, a meeting is transcribed in seconds on fast servers instead of your laptop, single recordings run longer than device memory allows, and past meetings reopen from a history. It is not live, so there is no buy button yet. Leave your email on the waitlist form and you will be told when it opens — no charge, no obligation."
+        }
+      ],
+      "table": {
+        "caption": "What separates the plans today",
+        "columns": [
+          "Free",
+          "Pro (coming soon)"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Where it runs",
+              "Your browser"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "plan-where",
+            "observedAt": "2026-12-26"
+          },
+          {
+            "cells": [
+              "Single recording length",
+              "Up to your device's memory and processor"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "plan-length",
+            "observedAt": "2026-12-26"
+          },
+          {
+            "cells": [
+              "Past meetings",
+              "Kept only on your device"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "plan-history",
+            "observedAt": "2026-12-26"
+          },
+          {
+            "cells": [
+              "Notes and action items",
+              "Your OpenAI key or rule-based extraction"
+            ],
+            "status": "working",
+            "recordKey": "plan-notes",
+            "observedAt": "2026-12-26"
+          },
+          {
+            "cells": [
+              "Slack and ChatGPT handoff",
+              "Webhook and prompt copy"
+            ],
+            "status": "working",
+            "recordKey": "plan-handoff",
+            "observedAt": "2026-12-26"
+          }
+        ],
+        "lastCheckedAt": "2026-12-26"
+      }
+    },
+    {
+      "id": "roadmap",
+      "title": "What is coming",
+      "body": "Pro launches once server-side transcription is verified end to end. For scale: the meeting-notetaker market is subscription-based — Circleback lists Pro at $15 per seat per month and Otter.ai lists Pro at $16.99 per month ([Circleback pricing](https://www.circleback.ai/pricing), [Otter.ai pricing](https://otter.ai/pricing), both read 26 Dec 2026), so a future price here will sit in that band. Beyond Pro, the roadmap holds a bot that joins your calls and records them for you, a deeper Slack integration, and a native ChatGPT connection. None of these are live today; each ships only when it works. This is an independent site, not affiliated with Circleback, Otter.ai or any other product named on this page. Questions about the plans go to the [contact page](/contact/).",
+      "items": [
+        {
+          "title": "Bot that joins your calls",
+          "body": "Planned. Until it ships, bring the recording yourself — a file export or a live browser recording works today."
+        },
+        {
+          "title": "Deeper Slack integration",
+          "body": "Planned beyond the incoming-webhook handoff you can use now."
+        },
+        {
+          "title": "Native ChatGPT connection",
+          "body": "Planned beyond the copy-prompt and open-in-ChatGPT buttons available now."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Pricing questions",
+      "body": "Billing questions, answered before there is anything to bill. The [terms](/terms/) state the no-charge position in full."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Why is the tool free when competitors charge $15–35 a month?",
+      "answer": "Because this tool's core work happens in your browser, on your device, at no server cost — so there is nothing to bill for. Tools like Circleback and Otter.ai run transcription on their servers, which is what the subscription pays for (their pricing pages, read 26 Dec 2026). The planned Pro plan sells that same server speed here."
+    },
+    {
+      "question": "How much will Pro cost when it launches?",
+      "answer": "The price is not final, so it is not shown here. It will sit in the range comparable tools charge for the same job, and waitlist members hear the final price first, before public launch."
+    },
+    {
+      "question": "Will I be charged when I join the waitlist?",
+      "answer": "No. The waitlist is an email list only: no card, no payment, no obligation. You are contacted when Pro opens, and nothing is charged until you actively buy after launch."
+    },
+    {
+      "question": "What happens to my recordings if a paid plan expires?",
+      "answer": "Nothing is deleted. Free results live on your own device, not on this site's servers, so an expired or cancelled plan only stops new server processing — your local transcripts and notes stay exactly where you saved them."
+    },
+    {
+      "question": "Is anything charged today?",
+      "answer": "No. There is no billing of any kind in this version: no prices are live and no purchase is possible. The terms of service state this, and the refund and cancellation terms will be published together with checkout when it opens."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Pricing",
+            "item": "https://site.example/pricing/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why is the tool free when competitors charge $15–35 a month?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Because this tool's core work happens in your browser, on your device, at no server cost, so there is nothing to bill for. Server-run competitors charge subscriptions for that work."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is anything charged today?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. There is no billing of any kind in this version: no prices are live and no purchase is possible."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

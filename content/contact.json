@@ -1,0 +1,53 @@
+{
+  "title": "Contact AI Meeting Notetaker",
+  "description": "Write to AI Meeting Notetaker about a wrong transcript, a missing feature or a question about your free meeting notes. We read every message.",
+  "h1": "Contact AI Meeting Notetaker",
+  "heroText": "AI Meeting Notetaker is an independent site run by its owner. There is no support desk and no sign-up: use the form on this page, and every message is read by a person.",
+  "ctas": [
+    {
+      "label": "Write your message",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to write about",
+      "body": "Most messages fall into three kinds. Whichever yours is, including a few details lets us answer without a round of follow-up questions.",
+      "items": [
+        {
+          "title": "A transcript or meeting summary that looks wrong",
+          "body": "Tell us the kind of audio you used (a Zoom recording, a phone memo, a live browser transcription), the English accent in the room, what the tool printed, and what you expected it to say instead."
+        },
+        {
+          "title": "A missing feature or a suggestion",
+          "body": "Describe the job you were trying to finish. If the meeting summary, the action-item list or a handoff to another tool missed something you need, say what the finished result should have looked like."
+        },
+        {
+          "title": "A question about how the tool works",
+          "body": "Ask anything about free meeting notes, speaker labels or where your audio goes while it is processed. The privacy policy answers most of these; a human still reads what it does not."
+        }
+      ]
+    },
+    {
+      "id": "what-we-cannot-help-with",
+      "title": "What we cannot help with",
+      "body": "This site offers free, automated browser transcription. We do not produce transcripts by hand, do not recover an audio file you lost before or after a run, and cannot fix a recording that is too noisy or too quiet to be understood in the first place."
+    },
+    {
+      "id": "what-to-include",
+      "title": "What to include",
+      "body": "One message, in English, with the page you were on and what went wrong or what you hoped for. We reply to every message that includes enough detail to act on, usually within a few days."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Contact AI Meeting Notetaker",
+    "publisher": {
+      "@type": "Organization",
+      "name": "AI Meeting Notetaker"
+    }
+  }
+}

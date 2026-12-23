@@ -1,0 +1,44 @@
+{
+  "title": "Cookies Notice – AI Meeting Notetaker",
+  "description": "AI Meeting Notetaker sets no tracking cookies. Your OpenAI key and tool preferences live in your browser's local storage and never reach our server.",
+  "h1": "Cookies Notice",
+  "heroText": "Short version: this site sets no advertising or tracking cookies. The tool keeps your settings on your own device instead of in a server-side profile.",
+  "ctas": [
+    {
+      "label": "Back to the tool",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-is-stored",
+      "title": "What is stored on your device",
+      "body": "The tool uses your browser's local storage, not cookies, to remember the preferences you set: the OpenAI key you entered, so you do not have to paste it again, and the options you chose for a run. Local storage is readable only by this site, in this browser, on this device."
+    },
+    {
+      "id": "what-is-not-stored",
+      "title": "What is never stored",
+      "body": "Your recordings are not stored anywhere by us. A Zoom recording you open in the tool is read from your own disk and processed in memory in your browser; when you close the tab, it is gone. We keep no transcript archive and no account data, because there are no accounts."
+    },
+    {
+      "id": "clearing",
+      "title": "Clearing what is stored",
+      "body": "To remove everything, clear this site's data in your browser settings, or use the tool's own option to forget your key. Either works instantly and needs no request to us. Details about each data type are in the privacy policy."
+    },
+    {
+      "id": "changes",
+      "title": "Changes",
+      "body": "If we ever add a tracking script or a cookie of our own, this page will say so before it ships. Today, a fresh visit to the site places no cookie in your browser."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Cookies Notice – AI Meeting Notetaker",
+    "publisher": {
+      "@type": "Organization",
+      "name": "AI Meeting Notetaker"
+    }
+  }
+}

@@ -1,0 +1,789 @@
+{
+  "title": "AI Meeting Notetaker – Free In-Browser Transcription & Notes",
+  "description": "Turn a meeting recording into a speaker-labeled transcript, notes and action items in your browser. Free, no sign-up; audio never leaves your device.",
+  "brandName": "AI Meeting Notetaker",
+  "domain": "ai-meeting-notetaker.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "AI Meeting Notetaker – Free In-Browser Transcription & Notes",
+    "description": "Turn a meeting recording into a speaker-labeled transcript, AI meeting notes and action items — free, in your browser. Send results to Slack or ChatGPT.",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "Home",
+    "role": "home",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "43d98d3f0a4c855f70f9259ace355554eb91bbc0ad26c2bab8eebe5d7a6e49ac",
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:2d7eacd7a0cccd4912b0d2ddeb4b4d110f76617c1725fef43fc935064d4e042a",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-23"
+  },
+  {
+    "path": "/pricing/",
+    "contentKey": "pricing",
+    "title": "Pricing – AI Meeting Notetaker",
+    "description": "Everything is free today: in-browser meeting transcription, AI meeting notes and action items, Slack and ChatGPT handoffs. A Pro plan is coming — join the waitlist.",
+    "index": true,
+    "canonical": "/pricing/",
+    "navLabel": "Pricing",
+    "role": "pricing",
+    "routeArchetype": "pricing",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/pricing/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "9a8be3b0638e7a34d9e5618c80d319a939a915f23fd7d2e3832809e3c87f19f2",
+    "requiredStates": [
+      "plans_ready",
+      "checkout_unavailable_or_removed"
+    ],
+    "requiredActions": [
+      "inspect_plan_limits",
+      "select_plan_or_contact"
+    ],
+    "copyContractRef": "copy:d8c5ae1eb38228a59554ef12d34490da01fc349ee4ec85d240025bf81f26846c",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-23"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "Contact AI Meeting Notetaker",
+    "description": "Write to AI Meeting Notetaker about a wrong transcript, a missing feature or a question about your free meeting notes. We read every message.",
+    "index": false,
+    "canonical": "/contact/",
+    "navLabel": "Contact",
+    "role": "contact",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "5271ffcda3d87e9d0e73f513e1a4f3d25541eb98d4b4933bc68a4c04d3f57ae5",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:f118272755a5650a470410e30ce93fe215ae64a04be8ff358e4203bf5e70ecdb",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-23"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "Privacy Policy – AI Meeting Notetaker",
+    "description": "How AI Meeting Notetaker handles your recordings: browser transcription on your own device, no uploads, and an OpenAI key you keep yourself.",
+    "index": false,
+    "canonical": "/privacy/",
+    "navLabel": "Privacy",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:39b5236ecb1072c76ec68709990b67b407f6b20eca1953077d11442b20c8113f",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-23"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "Terms of Service – AI Meeting Notetaker",
+    "description": "The simple terms for using AI Meeting Notetaker: a free browser tool offered as is, with rules on consent, your OpenAI key and acceptable use.",
+    "index": false,
+    "canonical": "/terms/",
+    "navLabel": "Terms",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:af7249f922b8dff2d9e3019ae6217eecd09f89be453c5072ca70b2b194f9568b",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-23"
+  },
+  {
+    "path": "/cookies/",
+    "contentKey": "cookies",
+    "title": "Cookies Notice – AI Meeting Notetaker",
+    "description": "AI Meeting Notetaker sets no tracking cookies. Your OpenAI key and tool preferences live in your browser's local storage and never reach our server.",
+    "index": false,
+    "canonical": "/cookies/",
+    "navLabel": "Cookies Notice – AI Meeting Notetaker",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:600c9e4d9e5c30035eda73651f12334234dde76944cd1bb1b58e4d261f211cc5",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-23"
+  }
+],
+  "nav": [
+  {
+    "label": "Home",
+    "href": "/"
+  },
+  {
+    "label": "Pricing",
+    "href": "/pricing/"
+  }
+],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+  "background": "#141b18",
+  "surface": "#202b26",
+  "text": "#ede9de",
+  "accent": "#f2c230",
+  "font": "system-ui, sans-serif"
+},
+  "visual": {
+  "layoutArchetype": "One console on a dark booth ground: every page is a single c",
+  "navigationModel": "Wordmark left, Home / Pricing / Contact grouped close beside",
+  "heroComposition": "One compact Hanken Grotesk headline line reading as the tool",
+  "radiusFamily": "One family: cards and the console 14px, controls and buttons",
+  "buttonGeometry": "Solid rectangles 48px tall, 8px radius, 24px side padding; t",
+  "surfaceTreatment": "Two lightness steps: the green-black ground, one-step-lighte",
+  "backgroundTexture": "None: the booth ground stays flat; the only texture is the c",
+  "dataDisplay": "The transcript is the site's table: speaker name tag at each",
+  "iconLanguage": "1.5px-stroke line icons on a 24 grid (upload, mic, stop, cop",
+  "sectionSequence": [
+    "tool",
+    "privacy-strip",
+    "how-it-works",
+    "what-you-get",
+    "accents",
+    "limitations",
+    "tips",
+    "faq",
+    "back-to-the-tool"
+  ],
+  "density": "comfortable",
+  "motion": "subtle",
+  "motionMotifs": [
+    "the waveform strip fills as work progresses, role=progressba",
+    "result paragraphs fade in short (200ms) as segments land",
+    "every control answers press with a deepen, not a lift"
+  ],
+  "typeScale": 1.4,
+  "headingWeight": 700,
+  "headingCase": "none",
+  "contentMeasure": 72,
+  "maxWidth": 1120,
+  "colors": {
+    "background": "#141b18",
+    "surface": "#202b26",
+    "text": "#ede9de",
+    "accent": "#f2c230",
+    "secondary": "#7fd1b9",
+    "gradient": {
+      "angle": 180,
+      "from": "#2f2f1b",
+      "to": "#574d1f"
+    },
+    "font": "'Hanken Grotesk', 'Segoe UI', sans-serif",
+    "headingFont": "'Hanken Grotesk', 'Segoe UI', sans-serif"
+  },
+  "variantDefaults": {
+    "button": "Primary: amber #F2C230 fill, #2A2410 label, 48px tall, 8px r",
+    "hero": "Hanken Grotesk 700, clamp(30px,3.6vw,46px), one line, left-a",
+    "cards": "Paper cards #F4F1E8 with dark ink, 24px padding, no border,",
+    "faq": "Single column, question 600 same size, answer in body colour",
+    "input": "Paper fields: #F4F1E8 fill on dark panels or white on paper",
+    "upload": "2px dashed #3A4740 visible edge, 8px radius, min 160px tall,",
+    "statusStrip": "One 13px muted line inside the card's bottom edge, separated",
+    "table": "Real tables: label column left, values right-aligned tabular"
+  },
+  "aestheticDirection": "transcript console — amber speaker tags on a lit paper card",
+  "customDialect": {
+    "space": {
+      "related": 1,
+      "group": 1,
+      "section": 1.15
+    },
+    "headingTracking": "-0.01em",
+    "displayFloorBoost": 1,
+    "textureOpacity": 0,
+    "motion": {
+      "duration": 0.8,
+      "distance": 1,
+      "ease": "cubic-bezier(0.3,0,0.2,1)"
+    }
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "Your recording never leaves this browser.",
+    "lede": "Drop a meeting recording and get a speaker-labeled transcript, notes and action items — free, on your own device."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav"
+      },
+      {
+        "type": "hero",
+        "variant": "one compact left-aligned line that reads as the tool's title",
+        "emphasis": "lead"
+      },
+      {
+        "type": "tool",
+        "variant": "one large paper-white console card, full container width: da",
+        "capability": "meeting-transcriber",
+        "motion": "the waveform strip fills left to right while transcription r"
+      },
+      {
+        "type": "statusStrip",
+        "variant": "one quiet 13px line at the console card's bottom edge: trans",
+        "source": "privacy"
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "group",
+            "span": 7,
+            "children": [
+              {
+                "type": "steps",
+                "variant": "plain numerals at text size, generous gaps, no badges",
+                "source": "how-it-works"
+              },
+              {
+                "type": "media",
+                "variant": "wide low abstract waveform-strip figure at 12px radius with",
+                "source": "how-it-works"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "span": 5,
+            "children": [
+              {
+                "type": "prose",
+                "source": "privacy",
+                "emphasis": "normal"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "group",
+        "children": [
+          {
+            "type": "prose",
+            "source": "notes"
+          }
+        ]
+      },
+      {
+        "type": "group",
+        "children": [
+          {
+            "type": "prose",
+            "source": "accents"
+          }
+        ]
+      },
+      {
+        "type": "group",
+        "children": [
+          {
+            "type": "prose",
+            "source": "limitations"
+          }
+        ]
+      },
+      {
+        "type": "group",
+        "children": [
+          {
+            "type": "prose",
+            "source": "tips"
+          }
+        ]
+      },
+      {
+        "type": "faq",
+        "variant": "single column, questions 600 same size, answers in body colo",
+        "source": "faq"
+      },
+      {
+        "type": "actions",
+        "variant": "one primary-styled in-page link back to the console, worded",
+        "source": "get-started"
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/pricing/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "one compact left-aligned line naming the page",
+          "emphasis": "lead"
+        },
+        {
+          "type": "cards",
+          "variant": "two plan cards side by side: Free as the site's full product",
+          "source": "plans",
+          "emphasis": "lead"
+        },
+        {
+          "type": "prose",
+          "variant": "short reading column on what a paid plan may add later",
+          "source": "roadmap"
+        },
+        {
+          "type": "faq",
+          "variant": "single column, spacing only",
+          "source": "faq"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/contact/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "prose",
+          "source": "what-to-write"
+        },
+        {
+          "type": "prose",
+          "source": "what-we-cannot-help-with"
+        },
+        {
+          "type": "prose",
+          "source": "what-to-include"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "one compact left-aligned line that reads as the tool's title",
+          "emphasis": "lead"
+        },
+        {
+          "type": "tool",
+          "variant": "one large paper-white console card, full container width: da",
+          "capability": "meeting-transcriber",
+          "motion": "the waveform strip fills left to right while transcription r"
+        },
+        {
+          "type": "statusStrip",
+          "variant": "one quiet 13px line at the console card's bottom edge: trans",
+          "source": "privacy"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "steps",
+                  "variant": "plain numerals at text size, generous gaps, no badges",
+                  "source": "how-it-works"
+                },
+                {
+                  "type": "media",
+                  "variant": "wide low abstract waveform-strip figure at 12px radius with",
+                  "source": "how-it-works"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 5,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "privacy",
+                  "emphasis": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "children": [
+            {
+              "type": "prose",
+              "source": "notes"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "children": [
+            {
+              "type": "prose",
+              "source": "accents"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "children": [
+            {
+              "type": "prose",
+              "source": "limitations"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "children": [
+            {
+              "type": "prose",
+              "source": "tips"
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "variant": "single column, questions 600 same size, answers in body colo",
+          "source": "faq"
+        },
+        {
+          "type": "actions",
+          "variant": "one primary-styled in-page link back to the console, worded",
+          "source": "get-started"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [],
+  "toolSpecs": [
+  {
+    "id": "meeting-transcriber",
+    "title": "Meeting transcriber",
+    "jtbd": "Transcribe an English meeting audio or video file, or a recording made in the browser, on the visitor's own device into a speaker-labeled transcript, dropping suspected hallucination segments instead of printing garbled text.",
+    "inputs": [
+      {
+        "id": "audio",
+        "kind": "file",
+        "label": "Meeting recording",
+        "required": true,
+        "typical": {
+          "kind": "speech",
+          "profile": "an English business meeting, US or Southeast Asian accents, 5-60 minutes, m4a/mp3/wav or a Zoom export"
+        }
+      }
+    ],
+    "output": {
+      "label": "Speaker-labeled transcript",
+      "description": "Paragraphs labeled Speaker 1, Speaker 2... with the recording's waveform strip showing progress; suspected hallucination segments are dropped, and audio with no speech reports exactly 'No speech detec"
+    },
+    "acceptance": [
+      {
+        "id": "record-in-browser",
+        "given": {},
+        "expect": [
+          {
+            "kind": "non-empty"
+          }
+        ],
+        "actions": [
+          {
+            "do": "click",
+            "target": "Start recording"
+          },
+          {
+            "do": "click",
+            "target": "Stop recording"
+          },
+          {
+            "do": "click",
+            "target": "Transcribe"
+          }
+        ]
+      },
+      {
+        "id": "silence-reports-honestly",
+        "given": {},
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "No speech detected"
+          },
+          {
+            "kind": "not-contains",
+            "value": "Speaker 1"
+          }
+        ],
+        "files": {
+          "audio": {
+            "name": "silence.wav",
+            "mimeType": "audio/wav",
+            "base64": "UklGRmgAAAB3QVtFZb10IBgAAAAQAQBAHwAAAQHfAAACABgAAGRhdGFEAAAAAAAA"
+          }
+        },
+        "expectedState": "success"
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "The model weights download into the visitor's browser cache on first use and the site's server never receives the recording or the transcript."
+  }
+],
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Transcribe an English meeting audio or video file, or a recording made in the browser, on the visitor's own device into a speaker-labeled transcript, dropping suspected hallucination segments instead of printing garbled text."],"requiresAuth":false,"requiresBilling":false},
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": null,
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": "551cb7679c83e924e8dfb96ce7a16a4099dd33f740ea2e94399c0e3cd327ec72",
+  "assetPlan": [
+  {
+    "path": "/images/entities/plan-where.svg",
+    "subject": "Where it runs",
+    "purpose": "",
+    "alt": "Where it runs",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "plan-where",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/plan-length.svg",
+    "subject": "Single recording length",
+    "purpose": "",
+    "alt": "Single recording length",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "plan-length",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/plan-history.svg",
+    "subject": "Past meetings",
+    "purpose": "",
+    "alt": "Past meetings",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "plan-history",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/plan-notes.svg",
+    "subject": "Notes and action items",
+    "purpose": "",
+    "alt": "Notes and action items",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "plan-notes",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/plan-handoff.svg",
+    "subject": "Slack and ChatGPT handoff",
+    "purpose": "",
+    "alt": "Slack and ChatGPT handoff",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "plan-handoff",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": ":root{--background:#141B18;--surface:#202B26;--surface-alt:#F4F1E8;--text:#EDE9DE;--text-muted:#B9C2B8;--accent:#F2C230;--on-accent:#2A2410;--secondary:#7FD1B9;--line:#3A4740;--radius:14px;--radius-control:8px;--on-paper:#1C241F;--on-paper-muted:#5A6459;}::selection{background:var(--accent);color:var(--on-accent);}:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}a:focus-visible{outline-offset:3px;}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "meeting-transcriber"
+  ],
+  "authE2E": false,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;700&display=swap"],
+  "ogImage": null,
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "Product",
+    "links": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Pricing",
+        "href": "/pricing/"
+      }
+    ]
+  },
+  {
+    "title": "Support",
+    "links": [
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      }
+    ]
+  },
+  {
+    "title": "Legal",
+    "links": [
+      {
+        "label": "Privacy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Terms",
+        "href": "/terms/"
+      },
+      {
+        "label": "Cookies",
+        "href": "/cookies/"
+      }
+    ]
+  }
+],
+  "footerNote": "AI Meeting Notetaker is an independent free tool run by its owner and is not affiliated with OpenAI, Slack, Otter.ai, Fireflies.ai, Fathom or Circleback."
+}

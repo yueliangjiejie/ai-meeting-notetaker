@@ -1,0 +1,232 @@
+{
+  "title": "AI Meeting Notetaker – Free In-Browser Transcription & Notes",
+  "description": "Turn a meeting recording into a speaker-labeled transcript, AI meeting notes and action items — free, in your browser. Send results to Slack or ChatGPT.",
+  "h1": "AI Meeting Notetaker",
+  "heroText": "Upload a recording or record straight in the browser and this AI meeting notetaker turns your audio to text with speaker labels, then drafts meeting notes and action items. It runs on your own device — today the file is not uploaded anywhere — no account is needed, and it is free. When the transcript is ready you can send the notes to Slack with a webhook or copy them into a ChatGPT prompt to keep asking questions.",
+  "ctas": [
+    {
+      "label": "Transcribe a meeting",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See what's free",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How it works",
+      "body": "From recording to meeting notes in four steps, without signing up for anything. Every step runs in your browser; the only network calls are the ones you choose, to OpenAI or Slack, using your own credentials.",
+      "steps": [
+        {
+          "title": "Upload audio or record in the browser",
+          "body": "Bring an audio or video file of your meeting, or record one live on the page. The file stays on your device: the transcription happens in your browser."
+        },
+        {
+          "title": "Meeting transcription with speaker labels",
+          "body": "An on-device speech model transcribes the audio to text and attributes each line to a speaker. Segments that look like model hallucinations — garbled words, invented phrases, repeated filler — are detected and dropped instead of printed."
+        },
+        {
+          "title": "AI meeting notes and action items",
+          "body": "The transcript is turned into a summary with decisions, action items and open questions. Paste your own OpenAI key for a stronger summary, or use the built-in rule-based extraction, which scans for commitments like \"will send\", \"by Friday\" and named owners."
+        },
+        {
+          "title": "Send it where the work happens",
+          "body": "Post the notes to a Slack channel with your own incoming Slack webhook, or copy a ready-made ChatGPT prompt that carries the transcript so you can keep asking questions about the meeting."
+        }
+      ]
+    },
+    {
+      "id": "notes",
+      "title": "What the notes look like",
+      "body": "Each run produces a structured set of ai meeting notes you can read in under a minute and act on immediately. The example below shows the shape on a typical client call.",
+      "items": [
+        {
+          "title": "Summary",
+          "body": "A short paragraph of what the meeting was about and what it settled, so a colleague who missed the call catches up fast."
+        },
+        {
+          "title": "Action items",
+          "body": "Each commitment gets an owner and a deadline when the transcript names one: \"Priya will send the revised quote by Friday 14 March.\" Owners without a clear deadline are listed as open."
+        },
+        {
+          "title": "Decisions",
+          "body": "What was agreed, stated once, in the words the meeting used — not a paraphrase that changes the meaning."
+        },
+        {
+          "title": "Open questions",
+          "body": "Anything raised but left unanswered, so nothing raised in the call quietly disappears before the next one."
+        }
+      ]
+    },
+    {
+      "id": "accents",
+      "title": "Built for real meetings, not studio audio",
+      "body": "The transcription is tuned for the way English is actually spoken in business calls: American, Singaporean, Malaysian, Filipino, Indian, Indonesian, Vietnamese and Thai accents, over webcam mics and conference-room systems, with crosstalk and the occasional \"sorry, you go ahead\". Two things keep the output honest rather than merely confident: a stronger on-device model instead of a small one, and per-segment screening that discards any passage whose speech probability or length looks implausible. You will see a gap where audio was unclear, not a paragraph of invented text. If a run ever prints something the recording never said, tell us through the [contact form](/contact/) — those reports drive the filtering rules.",
+      "items": [
+        {
+          "title": "Unclear audio is marked, not invented",
+          "body": "Passages that fail the sanity checks are dropped from the transcript. A gap you can see is more useful than garbled text you have to distrust."
+        },
+        {
+          "title": "Long calls depend on your hardware",
+          "body": "Transcription speed and maximum recording length follow your device's memory and processor. A one-hour call is routine on a recent laptop; multi-hour files may need splitting."
+        },
+        {
+          "title": "English only for now",
+          "body": "The model handles English meetings. Other languages are on the roadmap, not in the tool today."
+        }
+      ]
+    },
+    {
+      "id": "privacy",
+      "title": "Nothing leaves your device today",
+      "body": "This is the part most meeting tools cannot say. Today, the transcription, the notes and the action items are produced inside your browser; this site's servers do not receive your audio, your transcript or your key. Two exceptions, both yours by choice: if you paste an OpenAI key, your browser sends the transcript directly to OpenAI to draft the summary — the key is stored only in your browser's local storage and this site never sees or stores it; and if you send notes to Slack, your browser posts them straight to the webhook address you supply. Close the tab and the recording is gone unless you saved it. The [privacy policy](/privacy/) sets out the full picture.",
+      "items": [
+        {
+          "title": "No account, no sign-up",
+          "body": "There is nothing to register for. Open the page, upload audio, get notes."
+        },
+        {
+          "title": "Your OpenAI key stays yours",
+          "body": "It sits in local storage on your device and is sent only to OpenAI, from your browser, when you ask for a summary."
+        },
+        {
+          "title": "No meeting history on our side",
+          "body": "We keep no copies of recordings, transcripts or notes, so there is nothing stored to leak."
+        }
+      ]
+    },
+    {
+      "id": "limitations",
+      "title": "What this tool does not do",
+      "body": "Honest limits, so you can decide in ten seconds whether it fits your meeting. Today the tool is a transcription and notes workflow you run yourself: it does not join calls on its own, it does not connect to your calendar, and there is no native Slack or ChatGPT app — the Slack handoff uses a webhook you control and the ChatGPT handoff copies a prompt. It transcribes English only. Rule-based action-item extraction is a simplification: without an OpenAI key it catches explicit commitments (\"X will do Y by Z\") and can miss implicit ones. Very long recordings can exhaust device memory. If a limit is blocking you, say so via the [contact page](/contact/) — the roadmap is ordered by what visitors report.",
+      "items": [
+        {
+          "title": "No meeting bot yet",
+          "body": "A bot that joins the call and records it for you is planned; for now you bring the recording."
+        },
+        {
+          "title": "Rule-based fallback is simpler",
+          "body": "Without a key, extraction finds explicit commitments only. For nuanced discussions, paste an OpenAI key."
+        }
+      ]
+    },
+    {
+      "id": "tips",
+      "title": "Tips for a better transcript",
+      "body": "A few habits that measurably improve speaker labels and reduce dropped segments, whichever recording you bring.",
+      "items": [
+        {
+          "title": "One mic per voice where you can",
+          "body": "Speaker labels come from voice characteristics. A shared conference-room mic makes two voices look like one; individual mics or a good video-call recording keep them apart."
+        },
+        {
+          "title": "Say names at the start",
+          "body": "When someone new speaks for the first time, having another participant greet them by name gives the labels an anchor to be checked against."
+        },
+        {
+          "title": "Trim dead air from long files",
+          "body": "Long silences and held music waste processing time on your device. Cutting them shortens the wait without losing a word."
+        },
+        {
+          "title": "Prefer the original recording over a re-recording",
+          "body": "A direct export from your call app carries cleaner audio than a phone filmed at a screen, and clean audio means fewer segments dropped."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Frequently asked questions",
+      "body": "Short answers to the questions visitors ask before their first run. Anything about the plans lives on the [pricing page](/pricing/)."
+    },
+    {
+      "id": "get-started",
+      "title": "Start a transcript now",
+      "body": "Your next meeting is already recorded somewhere — [bring it here](/) and have the notes done in minutes."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is this meeting notetaker really free?",
+      "answer": "Yes. Transcription runs on your own device, so there is no server cost to pass on to you: no account, no credit card, no minutes quota. A Pro plan is planned — when it launches, its transcription would run on fast servers instead of your laptop — but it is not live, so today nothing you record leaves your device and the whole workflow, Slack and ChatGPT handoffs included, is free."
+    },
+    {
+      "question": "Do I need an OpenAI key to get meeting notes?",
+      "answer": "No. Without a key the tool uses rule-based extraction, which scans the transcript for explicit commitments and deadlines. Pasting your own OpenAI key gives a stronger, context-aware summary; the key stays in your browser's local storage and requests go directly from your browser to OpenAI."
+    },
+    {
+      "question": "Can I transcribe a Zoom or Teams recording?",
+      "answer": "Yes. Export the recording as an audio or video file from Zoom, Teams, Google Meet or any other call app and upload it here. The file is processed locally in your browser exactly like any other recording."
+    },
+    {
+      "question": "What happens to parts of the audio the model is unsure about?",
+      "answer": "Each transcribed segment is screened for signs of hallucination — very low speech probability, implausible length, garbled or repeated text. Suspect segments are dropped, so you may see a gap in the transcript. A visible gap beats printed gibberish; you can replay the audio at that point yourself."
+    },
+    {
+      "question": "Does it join my meetings automatically?",
+      "answer": "Not yet. Today you bring the recording — a file export or a live browser recording after the call. A bot that joins calls on its own is on the roadmap and is not part of the current tool."
+    },
+    {
+      "question": "What languages does it support?",
+      "answer": "English, including the accents common in US and Southeast Asian business calls. Meetings in other languages are not supported in this version."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "AI Meeting Notetaker",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web browser",
+        "description": "Free in-browser AI meeting notetaker: transcribes meeting recordings to speaker-labeled text, drafts meeting notes and action items, and hands off to Slack or ChatGPT.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is this meeting notetaker really free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Transcription runs on your own device, so there is no server cost to pass on to you: no account, no credit card, no minutes quota. A Pro plan is planned, and when it launches its transcription would run on fast servers instead of your laptop; until then the whole workflow is free and nothing leaves your device."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need an OpenAI key to get meeting notes?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Without a key the tool uses rule-based extraction, which scans the transcript for explicit commitments and deadlines. Pasting your own OpenAI key gives a stronger, context-aware summary; the key stays in your browser's local storage."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I transcribe a Zoom or Teams recording?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Export the recording as an audio or video file from Zoom, Teams, Google Meet or any other call app and upload it here. The file is processed locally in your browser."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it join my meetings automatically?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not yet. Today you bring the recording. A bot that joins calls on its own is on the roadmap and is not part of the current tool."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

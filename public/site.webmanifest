@@ -1,0 +1,16 @@
+{
+  "name": "AI Meeting Notetaker",
+  "short_name": "AI Meeting Notetaker",
+  "description": "Turn a meeting recording into a speaker-labeled transcript, notes and action items in your browser. Free, no sign-up; audio never leaves your device.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#141b18",
+  "theme_color": "#141b18",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "title": "Terms of Service – AI Meeting Notetaker",
+  "description": "The simple terms for using AI Meeting Notetaker: a free browser tool offered as is, with rules on consent, your OpenAI key and acceptable use.",
+  "h1": "Terms of Service",
+  "heroText": "These terms cover the free tool at AI Meeting Notetaker. They are short on purpose: use the tool, keep your own keys safe, and record people only with their consent.",
+  "ctas": [
+    {
+      "label": "Use the tool",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "the-service",
+      "title": "The service",
+      "body": "AI Meeting Notetaker is a free browser transcription and notes tool offered as is, without any warranty of accuracy. Machine transcripts contain errors, especially with heavy accents, crosstalk or poor audio. Always proofread a transcript and any meeting summary before you rely on it or share it."
+    },
+    {
+      "id": "your-keys-and-costs",
+      "title": "Your keys and your costs",
+      "body": "If you use your own OpenAI key or your own Slack webhook, you are responsible for that key or webhook, for keeping it secret, and for any charges OpenAI bills you directly. Nothing on this site asks you to pay us."
+    },
+    {
+      "id": "consent-and-lawful-use",
+      "title": "Consent and lawful use",
+      "body": "Recording a meeting may require the consent of everyone on the call, depending on where you and they are. You are responsible for recording lawfully and for what you do with a transcript. Do not use the tool to transcribe conversations you are not party to or have no right to record."
+    },
+    {
+      "id": "no-affiliation",
+      "title": "No affiliation",
+      "body": "AI Meeting Notetaker is an independent site. It is not affiliated with OpenAI, Slack, Zoom, Circleback, Otter.ai, Fireflies.ai or Fathom; their names are used only to describe what the tool works with or how it compares. Copying notes out as a ChatGPT prompt goes to ChatGPT under your own account and subject to OpenAI's terms."
+    },
+    {
+      "id": "liability",
+      "title": "Liability",
+      "body": "To the extent the law allows, we are not liable for decisions you make from an imperfect transcript, for lost recordings, or for charges a third-party service bills you. If any part of these terms is unenforceable, the rest still stands."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Terms of Service – AI Meeting Notetaker",
+    "publisher": {
+      "@type": "Organization",
+      "name": "AI Meeting Notetaker"
+    }
+  }
+}
