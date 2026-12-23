@@ -369,7 +369,7 @@ export function MeetingTool({ strings: s }: { strings: UiStrings }) {
             if (dropped) pick(dropped);
           }}
         >
-          <Dropzone over={dragOver} file={<input ref={fileRef} type="file" name="audio" data-input="audio" accept="audio/*,video/*" onChange={onPick} />} choose={file ? s.changeFile : s.chooseFile}>
+          <Dropzone over={dragOver} file={<input ref={fileRef} type="file" name="audio" data-tool-input="audio" accept="audio/*,video/*" onChange={onPick} />} choose={file ? s.changeFile : s.chooseFile}>
             <strong className="drop-title">{file ? file.name : s.dropTitle}</strong>
             <span className="drop-hint">{file ? `${(file.size / 1048576).toFixed(1)} MB` : s.dropHint}</span>
           </Dropzone>

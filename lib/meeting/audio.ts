@@ -54,12 +54,14 @@ function isEmptyWav(bytes: ArrayBuffer): boolean {
     return text;
   };
   if (tag(0, 4) !== "RIFF" || tag(8, 4) !== "WAVE") return false;
-  let offset = 12;
-  while (offset + 8 <= bytes.byteLength) {
-    const id = tag(offset, 4);
-    const size = view.getUint32(offset + 4, true);
-    if (id === "data") return size === 0 || bytes.byteLength <= offset + 8;
-    offset += 8 + size + (size % 2);
+  // Some recorders write junk before a proper chunk id, so a strict chunk
+  // walk can run off the rails; scan for the "data" id anywhere instead.
+  const raw = new Uint8Array(bytes);
+  for (let offset = 12; offset + 8 <= raw.length; offset++) {
+    if (raw[offset] === 0x64 && raw[offset + 1] === 0x61 && raw[offset + 2] === 0x74 && raw[offset + 3] === 0x61) {
+      const size = view.getUint32(offset + 4, true);
+      return size === 0 || raw.length <= offset + 8;
+    }
   }
   return false;
 }
