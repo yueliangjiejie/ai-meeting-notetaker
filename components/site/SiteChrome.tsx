@@ -4,6 +4,9 @@
 // lib/ui-strings. The phone menu is a CSS-only <details>, so the chrome ships
 // no script at all; SiteEvents mounts once here on every page.
 
+"use client";
+
+import { usePathname } from "next/navigation";
 import { SiteEvents } from "@/components/SiteEvents";
 import type { Route, SiteConfig } from "@/lib/site-config";
 import { uiStringsFor } from "@/lib/ui-strings";
@@ -33,7 +36,9 @@ function NavLinks({ links, path }: { links: readonly NavLink[]; path: string }) 
 }
 
 /** The site's header: skip link, the brand, config.nav with aria-current, one CSS-only phone menu. */
-export function SiteHeader({ route, config, className }: { route: Route; config: SiteConfig; className?: string }) {
+export function SiteHeader({ route, config, className, currentPath }: { route: Route; config: SiteConfig; className?: string; currentPath?: string }) {
+  const pathname = usePathname();
+  const here = pathname ?? currentPath ?? route.path;
   const strings = uiStringsFor(config.language);
   const inNav = new Set(config.nav.map((link) => link.href));
   const rest = (config.footerGroups ?? []).flatMap((group) => group.links).filter((link) => !inNav.has(link.href));
@@ -47,7 +52,7 @@ export function SiteHeader({ route, config, className }: { route: Route; config:
             <span className="brand-name">{config.brandName}</span>
           </a>
           <nav className="chrome-nav" aria-label={strings.navAria}>
-            <NavLinks links={config.nav} path={route.path} />
+            <NavLinks links={config.nav} path={here} />
           </nav>
           <div className="chrome-end" />
         </div>
@@ -56,8 +61,8 @@ export function SiteHeader({ route, config, className }: { route: Route; config:
             <svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"><path d="M3 6h14M3 10h14M3 14h14" /></svg>
           </summary>
           <nav aria-label={strings.navAria}>
-            <NavLinks links={config.nav} path={route.path} />
-            <NavLinks links={rest} path={route.path} />
+            <NavLinks links={config.nav} path={here} />
+            <NavLinks links={rest} path={here} />
           </nav>
         </details>
       </header>
