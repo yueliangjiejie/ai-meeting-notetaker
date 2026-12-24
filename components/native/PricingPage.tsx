@@ -28,9 +28,8 @@ function PlanCards({ items, cta, strings }: { items: readonly PlanItem[]; cta?: 
   return (
     <Plans>
       {cards.map((item, index) => {
-        const { name, price, period, comingSoon } = planParts(item);
+        const { name, price, period } = planParts(item);
         const free = price === "$0";
-        const firstComingSoon = cards.findIndex((candidate) => planParts(candidate).comingSoon);
         return (
           <PlanCard
             key={name}
@@ -38,7 +37,6 @@ function PlanCards({ items, cta, strings }: { items: readonly PlanItem[]; cta?: 
             price={price}
             period={period}
             featured={free}
-            terms={comingSoon && index === firstComingSoon ? "Coming soon — not on sale yet." : undefined}
           >
             <p>{inline(item.body)}</p>
             {free ? (
@@ -66,7 +64,7 @@ function yearlyNote(items: readonly PlanItem[]) {
 function plansSection(section: PageSection, content: PageContent, strings: UiStrings) {
   const items = (section.items ?? []) as PlanItem[];
   return (
-    <Section id={section.id} level={1} title={content.h1} lead={content.heroText}>
+    <Section id={section.id} level={1} title={content.h1} lead={content.heroText} className="ss-page-title">
       {section.body ? <p>{inline(section.body)}</p> : null}
       <PlanCards items={items} cta={content.ctas?.[0]} strings={strings} />
       {yearlyNote(items)}

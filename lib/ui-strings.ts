@@ -12,7 +12,7 @@ export const en = {
   toolLabel: "Meeting transcriber",
   toolAria: "Meeting transcriber",
   dropTitle: "Drop a meeting recording here",
-  dropHint: "Audio or video — MP3, M4A, WAV, WEBM, MOV. The file never leaves this device.",
+  dropHint: "Audio or video — MP3, M4A, WAV, WEBM, MOV.",
   chooseFile: "Choose a recording",
   changeFile: "Choose a different recording",
   captureLabel: "Capture",
@@ -41,7 +41,7 @@ export const en = {
   statusDoneOpenai: "Done — {duration} of audio transcribed via OpenAI in {elapsed}.",
   deviceWebgpu: "device's GPU",
   deviceWasm: "browser (CPU)",
-  privacyStrip: "Transcription runs on this device — nothing is uploaded. The first run downloads the speech model (about {size}) once into your browser cache.",
+  privacyStrip: "Runs entirely on this device — nothing is uploaded; the speech model (about {size}) downloads once on your first run.",
   // results
   noSpeech: "No speech detected",
   tabTranscript: "Transcript",

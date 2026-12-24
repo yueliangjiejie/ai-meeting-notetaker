@@ -22,11 +22,11 @@
         },
         {
           "title": "Pro — $9/month, coming soon",
-          "body": "Planned for people with several meetings a day: up to 180 meeting minutes per month with priority access to the paid processing path. This plan is not on sale yet."
+          "body": "Planned for people with several meetings a day: up to 180 meeting minutes per month with priority access to the paid processing path — roughly a dozen 15-minute calls, sized for daily stand-ups plus a weekly review."
         },
         {
           "title": "Studio — $19/month, coming soon",
-          "body": "Planned for heavier weekly meeting loads: up to 240 meeting minutes per month on the paid processing path. This plan is not on sale yet."
+          "body": "Planned for heavier weekly meeting loads: up to 240 meeting minutes per month on the paid processing path — sized for multiple client calls or workshop days."
         },
         {
           "title": "Yearly option — coming soon",
@@ -104,7 +104,7 @@
     },
     {
       "question": "What will happen to my transcripts when a paid plan launches?",
-      "answer": "Nothing is taken away. Transcripts and summaries you already made stay in your browser where they are, and the free tool keeps working the way it does now. A paid plan adds monthly minutes on the paid processing path; it does not lock existing files."
+      "answer": "Nothing is taken away. Transcripts and summaries you already made stay in your browser where they are, and the free tool keeps working the way it does now. Nothing later can lock, move or delete the files you already have."
     },
     {
       "question": "How will refunds work on paid plans?",
@@ -163,7 +163,7 @@
             "name": "What will happen to my transcripts when a paid plan launches?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Nothing is taken away. Transcripts and summaries you already made stay in your browser where they are, and the free tool keeps working the way it does now. A paid plan adds monthly minutes on the paid processing path; it does not lock existing files."
+              "text": "Nothing is taken away. Transcripts and summaries you already made stay in your browser where they are, and the free tool keeps working the way it does now. Nothing later can lock, move or delete the files you already have."
             }
           },
           {

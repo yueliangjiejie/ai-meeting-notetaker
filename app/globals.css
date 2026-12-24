@@ -741,3 +741,11 @@ table.data tr:last-child td { border-bottom: none; }
 .table-wrap { max-inline-size: 100%; }
 .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
 .table-scroll > .data { min-width: 620px; }
+
+/* ---- a level-1 page title gets the display step: 44px (step-4) over 18px
+   copy is too flat a jump for a page's h1; step-5 is the display size ---- */
+.ss-page-title .ss-head h1 { font-size: var(--step-5); }
+
+/* ---- plan cards sit two across so their body prose keeps a readable
+   measure (45-75 characters a line); three across squeezes it to ~31 ---- */
+.ss-plans { grid-template-columns: repeat(auto-fit, minmax(min(26rem, 100%), 1fr)); }

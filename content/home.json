@@ -5,7 +5,7 @@
   "heroText": "AI Meeting Notetaker turns an English meeting recording into a speaker-labeled transcript, a short summary and a list of action items — free, with no sign-up. The meeting transcription runs on your own device, so the audio never leaves your browser. Upload a file or record here, then send the result to a Slack channel with a webhook or continue working on it in ChatGPT.",
   "ctas": [
     {
-      "label": "Transcribe a meeting now",
+      "label": "Choose a recording and transcribe it",
       "href": "/",
       "primary": true
     },
@@ -130,14 +130,6 @@
       "title": "What it does today, and what's next",
       "body": "Honest limits, because a transcript you can't trust is worse than no transcript:",
       "items": [
-        {
-          "title": "English meetings only",
-          "body": "The speech model is tuned for English, and it handles American and Southeast Asian accents. Other languages are out of scope for now."
-        },
-        {
-          "title": "No bot joins your calls",
-          "body": "There is no meeting bot that sits in Zoom or Google Meet and transcribes live — that's on the roadmap, not shipped. You bring the recording, finished or in progress."
-        },
         {
           "title": "No native ChatGPT app",
           "body": "The ChatGPT handoff is a prompt you copy or a page that opens with your transcript loaded, not an official integration."
