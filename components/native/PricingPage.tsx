@@ -27,9 +27,10 @@ function PlanCards({ items, cta, strings }: { items: readonly PlanItem[]; cta?: 
   const cards = items.filter((item) => !item.title.startsWith("Yearly option"));
   return (
     <Plans>
-      {cards.map((item) => {
+      {cards.map((item, index) => {
         const { name, price, period, comingSoon } = planParts(item);
         const free = price === "$0";
+        const firstComingSoon = cards.findIndex((candidate) => planParts(candidate).comingSoon);
         return (
           <PlanCard
             key={name}
@@ -37,7 +38,7 @@ function PlanCards({ items, cta, strings }: { items: readonly PlanItem[]; cta?: 
             price={price}
             period={period}
             featured={free}
-            terms={comingSoon ? "Coming soon — not on sale yet." : undefined}
+            terms={comingSoon && index === firstComingSoon ? "Coming soon — not on sale yet." : undefined}
           >
             <p>{inline(item.body)}</p>
             {free ? (

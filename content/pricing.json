@@ -80,8 +80,7 @@
             "recordKey": "pricing-studio",
             "observedAt": "2026-12-27"
           }
-        ],
-        "lastCheckedAt": "2026-12-27"
+        ]
       }
     },
     {
@@ -93,7 +92,7 @@
   "faq": [
     {
       "question": "What does the free plan actually include?",
-      "answer": "Everything the tool does today: upload meeting audio or record in the browser, transcription with speaker labels on your own device, a meeting summary and action items, the ChatGPT prompt hand-off, and sending results to Slack through your own webhook. There is no signup and no card."
+      "answer": "The full list sits on the Free card above — nothing the tool does is held back behind a paywall. The paid plans only add monthly minutes and priority access on the paid processing path once they launch. There is no signup and no card."
     },
     {
       "question": "When do the paid plans launch?",
@@ -140,7 +139,7 @@
             "name": "What does the free plan actually include?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Everything the tool does today: upload meeting audio or record in the browser, transcription with speaker labels on your own device, a meeting summary and action items, the ChatGPT prompt hand-off, and sending results to Slack through your own webhook. There is no signup and no card."
+              "text": "The full list sits on the Free card above — nothing the tool does is held back behind a paywall. The paid plans only add monthly minutes and priority access on the paid processing path once they launch. There is no signup and no card."
             }
           },
           {
