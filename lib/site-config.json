@@ -1017,6 +1017,7 @@
     }
   ],
   "footerNote": "Runs on your device, so every core run is free — there is no meter. Nothing is billed today; paid plans will be announced here first. Comparison pages name competitor products factually and with a verification date; this site is not affiliated with any of them.",
+  "attribution": false,
   "freeFirstLaunch": {
     "reason": "no_domain",
     "deferred": [
@@ -1024,7 +1025,6 @@
       "google_sign_in"
     ]
   },
-  "attribution": false,
   "analyticsTags": {
     "ga4": "G-35020ZXL1P"
   },

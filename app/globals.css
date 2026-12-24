@@ -350,6 +350,104 @@ details.phone-menu[open] nav {
 .ss-tool .drop-hint { color: var(--on-paper-muted); }
 .ss-tool .ss-drop { border: 2px dashed #a9a9a0; background: #f7f7f4; }
 .drop-outer.drop-over .ss-drop { border-color: var(--accent); background: #ffffff; }
+/* The meeting tool stages its upload through the kit's .drop-outer inside a custom
+   .tool-flow, so the hero-tool growth rules (which address .ss-tool-body >
+   .ss-tool-part > .ss-drop) never reach it. Give that one wrapper the same growth
+   the kit gives its own drop area: the frame fills the first screen and the upload
+   area grows into the room (frame.css .ss-hero-tool drop rules, mirrored here). */
+.ss-hero-tool .ss-tool:has(> .tool-flow > .drop-outer > .ss-drop) {
+  min-block-size: min(42rem, 100svh - var(--ss-first-screen-top, 11rem));
+}
+.ss-hero-tool .ss-tool > .tool-flow {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+.tool-flow > .drop-outer { display: grid; flex-grow: 1; }
+.tool-flow > .drop-outer > .ss-drop { min-block-size: clamp(12rem, 32svh, 22rem); }
+
+/* Code-drawn figures for the home page's copy sections: a long stretch of prose
+   gets a diagram of what it says, drawn in markup from the site's own tokens —
+   no images. */
+.flow-figure {
+  margin: var(--sp-4) 0 0;
+  padding: var(--sp-4);
+  background: var(--surface);
+  border: 1px solid color-mix(in srgb, var(--line) 40%, transparent);
+  border-radius: var(--radius-card);
+}
+.flow-figure > figcaption { margin: var(--sp-3) 0 0; }
+.flow-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-5);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.flow-node {
+  position: relative;
+  flex: 1 1 13rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: var(--sp-3);
+  background: #f7f7f4;
+  border: 1px solid color-mix(in srgb, var(--line) 40%, transparent);
+  border-radius: var(--radius-ctl);
+}
+.flow-node:not(:last-child)::after {
+  content: "\\2192";
+  position: absolute;
+  top: 50%;
+  right: -1.3rem;
+  transform: translateY(-50%);
+  color: var(--accent);
+  font-weight: 600;
+}
+@media (max-width: 47.99rem) {
+  .flow-node:not(:last-child)::after { content: none; }
+}
+.flow-index {
+  display: inline-grid;
+  place-items: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 600;
+}
+.flow-label { font-weight: 600; }
+.privacy-lanes {
+  display: grid;
+  gap: var(--sp-3);
+  grid-template-columns: 1fr;
+}
+@media (min-width: 40rem) {
+  .privacy-lanes { grid-template-columns: 1.6fr 1fr; }
+}
+.flow-lane {
+  padding: var(--sp-3);
+  border: 1px solid color-mix(in srgb, var(--line) 40%, transparent);
+  border-radius: var(--radius-ctl);
+}
+.flow-lane-server {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.25rem;
+  background: #f7f7f4;
+}
+.flow-lane-name { margin: 0; font-weight: 600; }
+.flow-lane-steps { list-style: none; margin: var(--sp-2) 0 0; padding: 0; }
+.flow-lane-steps li + li::before {
+  content: "\\2193";
+  color: var(--accent);
+  font-weight: 600;
+  margin-right: 0.5rem;
+}
+.flow-lane-none { margin: 0; color: #5b6066; }
 
 /* capture chooser: which way the recording arrives, then its control */
 .capture-row { margin: 0 0 var(--sp-4); }
@@ -416,6 +514,9 @@ details.phone-menu[open] nav {
 .record-timer { font-variant-numeric: tabular-nums; font-size: 14px; }
 
 .record-btn.record-full { width: 100%; min-height: 88px; }
+/* One group of stacked controls, one width: the tool's primary action fills the
+   same column the record button fills, instead of sitting small beside it. */
+.tool-flow .ss-action .ss-primary { width: 100%; }
 
 @media (max-width: 759px) {
   .record-btn.record-full { min-height: 64px; }

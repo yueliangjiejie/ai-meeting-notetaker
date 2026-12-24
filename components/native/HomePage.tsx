@@ -10,6 +10,7 @@ import { uiStringsFor } from "@/lib/ui-strings";
 import type { NativeRouteProps } from "./registry";
 import { MeetingTool } from "./MeetingTool";
 import { TableFigure } from "./TableFigure";
+import { PipelineFigure, PrivacyFlowFigure } from "./FlowFigure";
 
 function itemsOf(section: PageSection) {
   return section.items?.map((item) => ({ title: item.title, text: item.body })) ?? [];
@@ -61,8 +62,15 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
           }
           const steps = stepsOf(section);
           const items = itemsOf(section);
+          const figure =
+            section.id === "how-it-works" && steps.length ? (
+              <PipelineFigure steps={steps} />
+            ) : section.id === "privacy" ? (
+              <PrivacyFlowFigure />
+            ) : null;
           return (
             <Section key={section.id} id={section.id} title={section.title} lead={inline(section.body)}>
+              {figure}
               {section.table ? <TableFigure table={section.table} /> : null}
               {steps.length ? <Points ordered items={steps} /> : null}
               {items.length ? <Points items={items} /> : null}
