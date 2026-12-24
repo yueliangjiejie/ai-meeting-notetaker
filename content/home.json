@@ -1,0 +1,272 @@
+{
+  "title": "AI Meeting Notetaker – Free, In-Browser, No Sign-Up",
+  "description": "Free AI meeting notetaker in your browser: upload a recording, get a speaker-labeled transcript with action items. No sign-up, and your audio never leaves your device.",
+  "h1": "Free AI Meeting Notetaker",
+  "heroText": "AI Meeting Notetaker turns an English meeting recording into a speaker-labeled transcript, a short summary and a list of action items — free, with no sign-up. The meeting transcription runs on your own device, so the audio never leaves your browser. Upload a file or record here, then send the result to a Slack channel with a webhook or continue working on it in ChatGPT.",
+  "ctas": [
+    {
+      "label": "Transcribe a meeting now",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See what's free and what's coming",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "answer",
+      "title": "Why it's free while Otter and Fireflies charge",
+      "body": "Every notetaker you'll compare against this one is a seat subscription, because theirs transcribes in a company's cloud. This one does the heavy work on your machine instead, so a meeting costs nothing to process — and you nothing. If you came here looking for a Circleback alternative without the per-seat price, this is that trade: you keep the audio on your device, they keep it on their servers.",
+      "items": [
+        {
+          "title": "The free tool does the whole job",
+          "body": "Upload the recording, get the transcript, the summary and the action items. Nothing here is a demo of a paid product."
+        },
+        {
+          "title": "Paid plans, when they arrive, buy quality and length",
+          "body": "Cloud transcription with a stronger model and longer meetings than a laptop can handle. Details live on the [pricing page](/pricing/), not as pop-ups here."
+        }
+      ],
+      "table": {
+        "caption": "How the free tool compares (competitor figures from their own pricing pages)",
+        "columns": [
+          "Tool",
+          "Free plan",
+          "Paid plans start",
+          "Where transcription runs"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "AI Meeting Notetaker",
+              "Free, no sign-up, transcription in your browser",
+              "Paid plans coming soon",
+              "Your device"
+            ],
+            "status": "working",
+            "recordKey": "own-tool-free",
+            "observedAt": "2026-12-27"
+          },
+          {
+            "cells": [
+              "Otter.ai",
+              "300 transcription minutes a month",
+              "Pro $16.99 per user a month",
+              "Otter's cloud"
+            ],
+            "status": "working",
+            "recordKey": "otter-pricing",
+            "evidenceRefs": [
+              "ev_082"
+            ],
+            "observedAt": "2026-12-24",
+            "sourceUrl": "https://otter.ai/pricing"
+          },
+          {
+            "cells": [
+              "Fireflies.ai",
+              "Limited free transcription credit",
+              "Pro $18 per seat a month",
+              "Fireflies' cloud"
+            ],
+            "status": "working",
+            "recordKey": "fireflies-pricing",
+            "evidenceRefs": [
+              "ev_083"
+            ],
+            "observedAt": "2026-12-24",
+            "sourceUrl": "https://fireflies.ai/pricing"
+          }
+        ],
+        "lastCheckedAt": "2026-12-27"
+      }
+    },
+    {
+      "id": "how-it-works",
+      "title": "How it works",
+      "body": "Four steps, all of them in this page and on your machine:",
+      "steps": [
+        {
+          "title": "Add your meeting",
+          "body": "Upload an audio or video file, or record straight into the browser. A silent or empty recording is detected and comes back as \"No speech detected\", never as garbled text."
+        },
+        {
+          "title": "Transcribe on your device",
+          "body": "On-device transcription uses an open-source speech recognition model, [Whisper](https://github.com/openai/whisper), that runs in your browser. Suspect segments — music, silence, overlap — are dropped instead of printed, and each line is labeled with its speaker."
+        },
+        {
+          "title": "Get notes and action items",
+          "body": "Paste your own OpenAI API key and the tool writes a meeting summary with owners and due dates. The key is saved only in your browser and requests go straight from your browser to OpenAI. Without a key, a rule-based pass picks out likely action items from phrases like \"will\", \"by Friday\" and named owners — and says plainly that this is the simpler method."
+        },
+        {
+          "title": "Send it where the work happens",
+          "body": "Paste a Slack incoming webhook URL from your workspace to post the summary straight into a channel, or copy the transcript as a ChatGPT prompt and keep asking questions about the meeting."
+        }
+      ]
+    },
+    {
+      "id": "privacy",
+      "title": "Your audio never leaves your browser",
+      "body": "The transcription happens on your device. No account, no upload, no copy of your meeting on anyone's server.",
+      "items": [
+        {
+          "title": "What the site's server sees",
+          "body": "Nothing you record and nothing of your transcript. Processing is local, so a meeting about a sensitive deal stays on your machine."
+        },
+        {
+          "title": "Where your OpenAI API key goes",
+          "body": "Into your browser's local storage only, and from your browser directly to OpenAI when you ask for AI-written notes. The site never handles it."
+        },
+        {
+          "title": "What you should still do",
+          "body": "Record meetings only where everyone involved knows and agrees — consent rules for recording differ by place. Read the [privacy page](/privacy/) for the full picture."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "What it does today, and what's next",
+      "body": "Honest limits, because a transcript you can't trust is worse than no transcript:",
+      "items": [
+        {
+          "title": "English meetings only",
+          "body": "The speech model is tuned for English, and it handles American and Southeast Asian accents. Other languages are out of scope for now."
+        },
+        {
+          "title": "No bot joins your calls",
+          "body": "There is no meeting bot that sits in Zoom or Google Meet and transcribes live — that's on the roadmap, not shipped. You bring the recording, finished or in progress."
+        },
+        {
+          "title": "No native ChatGPT app",
+          "body": "The ChatGPT handoff is a prompt you copy or a page that opens with your transcript loaded, not an official integration."
+        },
+        {
+          "title": "Your device does the work",
+          "body": "On-device transcription is only as fast as your machine, and very long meetings are better suited to the cloud transcription that the coming paid plans will offer."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Questions people ask",
+      "body": "Short answers to the things visitors ask before they trust a tool with a meeting."
+    },
+    {
+      "id": "start",
+      "title": "Try it on your last meeting",
+      "body": "One line above, then the tool:"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is it really free?",
+      "answer": "Yes. Meeting transcription, speaker labels and the rule-based action-item pass are free with no sign-up. Paid plans are coming soon and will add cloud transcription with a stronger model plus longer meetings; nothing on the free plan is gated today. See what's included on the [pricing page](/pricing/)."
+    },
+    {
+      "question": "Where does my audio go?",
+      "answer": "Nowhere. The file is processed by a Whisper speech model running inside your own browser tab, and nothing is uploaded to this site's server. See the privacy page for what is and isn't stored."
+    },
+    {
+      "question": "Do I need an OpenAI API key?",
+      "answer": "Only for the AI-written summary and action items. Your key stays in your browser's local storage and requests go directly from your browser to OpenAI — the site never sees it. Without a key you still get the transcript and a rule-based pass that flags likely action items."
+    },
+    {
+      "question": "How do I send notes to Slack?",
+      "answer": "Create an incoming webhook in your Slack workspace, paste the webhook URL into the tool, and the summary posts straight into the channel you chose. The request is made by your browser, so the site's server isn't involved."
+    },
+    {
+      "question": "Does it work with Zoom or Google Meet recordings?",
+      "answer": "Yes. Download the recording as you normally would and upload the file here. There is no bot that joins the call and transcribes live — that's roadmap, not something you can use today."
+    },
+    {
+      "question": "Can I transcribe a language other than English?",
+      "answer": "Not well, and we'd rather tell you that than print nonsense. The model is tuned for English, including American and Southeast Asian accents. A suspicious segment is dropped rather than guessed at, which is why you'll occasionally see a gap where another tool invents text."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "AI Meeting Notetaker",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "Organization",
+        "name": "AI Meeting Notetaker",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "AI Meeting Notetaker",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web browser",
+        "description": "Free in-browser meeting transcription with speaker labels, AI meeting notes and action items. Audio never leaves your device.",
+        "offers": [
+          {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is it really free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Meeting transcription, speaker labels and the rule-based action-item pass are free with no sign-up. Paid plans are coming soon and will add cloud transcription with a stronger model plus longer meetings; nothing on the free plan is gated today."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where does my audio go?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nowhere. The file is processed by a Whisper speech model running inside your own browser tab, and nothing is uploaded to this site's server."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need an OpenAI API key?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Only for the AI-written summary and action items. Your key stays in your browser's local storage and requests go directly from your browser to OpenAI. Without a key you still get the transcript and a rule-based pass that flags likely action items."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I send notes to Slack?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Create an incoming webhook in your Slack workspace, paste the webhook URL into the tool, and the summary posts straight into the channel you chose. The request is made by your browser, so the site's server isn't involved."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it work with Zoom or Google Meet recordings?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Download the recording as you normally would and upload the file here. There is no bot that joins the call and transcribes live."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I transcribe a language other than English?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not well, and we'd rather tell you that than print nonsense. The model is tuned for English, including American and Southeast Asian accents. A suspicious segment is dropped rather than guessed at."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

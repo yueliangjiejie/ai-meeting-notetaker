@@ -1,0 +1,59 @@
+{
+  "title": "Privacy – AI Meeting Notetaker",
+  "description": "Your audio never leaves your browser. Transcription runs on your device; an OpenAI key you add stays in your browser. Read the plain privacy facts.",
+  "h1": "Your audio never leaves your browser",
+  "heroText": "AI Meeting Notetaker is built so your meeting recording consent is yours to give: the tool processes the audio on your device, and there is no signup that could attach a name to a transcript.",
+  "ctas": [
+    {
+      "label": "Try the notetaker",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-stays-local",
+      "title": "What stays on your device",
+      "body": "When you upload meeting audio or record in the browser, the file is held in your browser's memory and transcribed there. It is not sent to this site's server, and this site has no audio storage to breach."
+    },
+    {
+      "id": "keys-and-webhooks",
+      "title": "Keys you bring stay in your browser",
+      "body": "Two optional features use credentials you own. An OpenAI API key you paste in for summaries is stored only in your browser's localStorage and your browser sends the request straight to OpenAI — this site's server never sees or stores it. A Slack webhook URL you add is handled the same way: your browser posts the message directly to Slack."
+    },
+    {
+      "id": "what-nothing-does",
+      "title": "What we cannot do",
+      "body": "No account is created, so there is no login database. No server-side transcript copy exists. We cannot read your transcripts, recover a lost transcript for you, or hand anything to anyone, because nothing reaches us."
+    },
+    {
+      "id": "consent",
+      "title": "Recording consent is your responsibility",
+      "body": "Recording a meeting legally usually requires telling everyone on the call. Laws differ by country and state. Before you record, make sure every participant knows and, where required, agrees. The tool records only what you choose to feed it and cannot tell whether you had consent."
+    },
+    {
+      "id": "who-runs",
+      "title": "Who runs this site",
+      "body": "It is an independent site run by its owner, one person. If a privacy question is not answered here, use the contact form on the contact page and it will be answered directly."
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Your audio never leaves your browser",
+    "author": {
+      "@type": "Organization",
+      "name": "AI Meeting Notetaker"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "AI Meeting Notetaker"
+    },
+    "url": "https://site.example/privacy/"
+  }
+}

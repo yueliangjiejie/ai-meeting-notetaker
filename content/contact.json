@@ -1,0 +1,61 @@
+{
+  "title": "Contact AI Meeting Notetaker",
+  "description": "Write to AI Meeting Notetaker about a transcript that looks wrong, a missing feature, the coming paid plans, or a privacy request. Every message is read by the owner.",
+  "h1": "Contact AI Meeting Notetaker",
+  "heroText": "Use the message form on this page to reach the owner directly. There is no support desk and no ticket queue: one person reads every message and replies in order.",
+  "ctas": [
+    {
+      "label": "Back to the notetaker",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What you can write about",
+      "body": "Most messages fall into one of these, and each has what helps most:",
+      "items": [
+        {
+          "title": "A result that looks wrong",
+          "body": "A transcript or summary that missed the mark. Include roughly how long the recording was, how many people spoke, and what the correct reading was."
+        },
+        {
+          "title": "An accent or audio type that failed",
+          "body": "Which English accent, and how the output went wrong. This decides what gets fixed next, so detail beats politeness."
+        },
+        {
+          "title": "A feature request",
+          "body": "What you tried to do and where the tool stopped you. Requests for a meeting bot that joins calls, or a native ChatGPT app, are on the roadmap but not built."
+        },
+        {
+          "title": "Privacy or deletion",
+          "body": "What you want handled and where it came from. The site stores no audio server-side, and the [privacy page](/privacy/) explains what does exist."
+        }
+      ]
+    },
+    {
+      "id": "what-to-include",
+      "title": "What to include so the message can be acted on",
+      "body": "A short description of what you did, what you expected, and what you got instead. For a wrong transcript, the section of the transcript itself is the most useful thing you can paste."
+    },
+    {
+      "id": "not-handled",
+      "title": "What this site cannot help with",
+      "body": "It cannot join your meetings (there is no meeting bot yet), recover a transcript after you closed the browser tab (nothing is kept server-side), or give legal advice on recording consent in your jurisdiction. Legal questions belong with a lawyer who knows your local rules."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Contact AI Meeting Notetaker",
+    "author": {
+      "@type": "Organization",
+      "name": "AI Meeting Notetaker"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "AI Meeting Notetaker"
+    }
+  }
+}

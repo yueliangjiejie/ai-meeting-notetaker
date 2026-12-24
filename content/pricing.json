@@ -1,0 +1,182 @@
+{
+  "title": "Pricing – AI Meeting Notetaker",
+  "description": "The meeting notetaker is free today. Pro and Studio plans are coming soon. See what each plan will include and what stays free.",
+  "h1": "AI Meeting Notetaker pricing",
+  "heroText": "You can transcribe meetings, get a speaker-labeled transcript, a meeting summary and action items without paying anything today. Two paid plans are on the way for heavier meeting loads; until they launch, the full tool stays free and no payment details are ever asked for.",
+  "ctas": [
+    {
+      "label": "Use the free notetaker",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "Plans",
+      "body": "One plan is live today. The two paid plans below are planned but not on sale yet: no checkout, no card, no charge.",
+      "items": [
+        {
+          "title": "Free — $0",
+          "body": "Everything in the tool today: upload meeting audio or record in the browser, on-device transcription with speaker labels, a meeting summary and action items, plus the ChatGPT prompt hand-off and your own Slack webhook. No signup, no minutes cap enforced by us — your device does the work."
+        },
+        {
+          "title": "Pro — $9/month, coming soon",
+          "body": "Planned for people with several meetings a day: up to 180 meeting minutes per month with priority access to the paid processing path. This plan is not on sale yet."
+        },
+        {
+          "title": "Studio — $19/month, coming soon",
+          "body": "Planned for heavier weekly meeting loads: up to 240 meeting minutes per month on the paid processing path. This plan is not on sale yet."
+        },
+        {
+          "title": "Yearly option — coming soon",
+          "body": "When the paid plans launch, both will also be sold yearly: Pro at $90 a year (two months free against the monthly price) and Studio at $190 a year. Nothing is billed until then."
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "What separates the plans",
+      "body": "One row per difference. Availability is the row that matters today.",
+      "table": {
+        "caption": "Plan comparison",
+        "columns": [
+          "Plan",
+          "Price",
+          "Meeting minutes",
+          "Status"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Free",
+              "$0",
+              "Runs on your own device",
+              "Live now"
+            ],
+            "status": "working",
+            "recordKey": "pricing-free",
+            "observedAt": "2026-12-27"
+          },
+          {
+            "cells": [
+              "Pro",
+              "$9/month or $90/year",
+              "180 per month",
+              "Coming soon"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "pricing-pro",
+            "observedAt": "2026-12-27"
+          },
+          {
+            "cells": [
+              "Studio",
+              "$19/month or $190/year",
+              "240 per month",
+              "Coming soon"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "pricing-studio",
+            "observedAt": "2026-12-27"
+          }
+        ],
+        "lastCheckedAt": "2026-12-27"
+      }
+    },
+    {
+      "id": "faq",
+      "title": "Pricing questions",
+      "body": "Billing questions people ask before deciding to wait or start free today, answered plainly."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What does the free plan actually include?",
+      "answer": "Everything the tool does today: upload meeting audio or record in the browser, transcription with speaker labels on your own device, a meeting summary and action items, the ChatGPT prompt hand-off, and sending results to Slack through your own webhook. There is no signup and no card."
+    },
+    {
+      "question": "When do the paid plans launch?",
+      "answer": "Pro and Studio are planned but not on sale. No date is promised. Until launch there is nothing to buy and nothing to cancel: the tool is free as it stands, and the paid plans will appear on this page the day checkout opens."
+    },
+    {
+      "question": "Will I be charged anything before a paid plan launches?",
+      "answer": "No. There is no checkout, no card form and no trial that converts. The site has no way to take a payment today, so an unexpected charge cannot happen."
+    },
+    {
+      "question": "What will happen to my transcripts when a paid plan launches?",
+      "answer": "Nothing is taken away. Transcripts and summaries you already made stay in your browser where they are, and the free tool keeps working the way it does now. A paid plan adds monthly minutes on the paid processing path; it does not lock existing files."
+    },
+    {
+      "question": "How will refunds work on paid plans?",
+      "answer": "Refund and cancellation terms will be written on the refund page when the first paid plan goes on sale, before anyone can be billed. Until then there is nothing to refund, because nothing can be paid."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "AI Meeting Notetaker",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Pricing",
+            "item": "https://site.example/pricing/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What does the free plan actually include?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Everything the tool does today: upload meeting audio or record in the browser, transcription with speaker labels on your own device, a meeting summary and action items, the ChatGPT prompt hand-off, and sending results to Slack through your own webhook. There is no signup and no card."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "When do the paid plans launch?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pro and Studio are planned but not on sale. No date is promised. Until launch there is nothing to buy and nothing to cancel: the tool is free as it stands, and the paid plans will appear on this page the day checkout opens."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will I be charged anything before a paid plan launches?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. There is no checkout, no card form and no trial that converts. The site has no way to take a payment today, so an unexpected charge cannot happen."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What will happen to my transcripts when a paid plan launches?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nothing is taken away. Transcripts and summaries you already made stay in your browser where they are, and the free tool keeps working the way it does now. A paid plan adds monthly minutes on the paid processing path; it does not lock existing files."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How will refunds work on paid plans?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Refund and cancellation terms will be written on the refund page when the first paid plan goes on sale, before anyone can be billed. Until then there is nothing to refund, because nothing can be paid."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

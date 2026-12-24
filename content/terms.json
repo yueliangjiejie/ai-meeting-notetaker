@@ -1,0 +1,49 @@
+{
+  "title": "Terms of Service – AI Meeting Notetaker",
+  "description": "Plain terms for the free in-browser meeting notetaker: what the service is, what you are responsible for, and what it does not promise.",
+  "h1": "Terms of Service",
+  "heroText": "These terms cover the free tool as it exists today: you upload meeting audio or record, and the tool returns a transcript and meeting summary in your browser.",
+  "ctas": [
+    {
+      "label": "Back to the notetaker",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "the-service",
+      "title": "What the service is",
+      "body": "AI Meeting Notetaker is a free browser-based tool that transcribes meeting audio on your own device into a speaker-labeled transcript and drafts a meeting summary and action items. Transcription runs locally; summaries using an OpenAI key you supply are requested by your browser directly to OpenAI. The site itself provides no server-side processing of your audio."
+    },
+    {
+      "id": "your-responsibilities",
+      "title": "Your responsibilities",
+      "body": "You confirm you have the right to record and process the audio you feed the tool, including the participants' consent to recording. You are responsible for checking transcripts and summaries before relying on them: automatic transcription makes mistakes, and the tool drops audio segments it suspects are mistranscribed rather than guessing."
+    },
+    {
+      "id": "no-warranty",
+      "title": "No warranty",
+      "body": "The tool is provided as is. Transcription accuracy depends on audio quality, accents and your device. Do not use it as the sole record for legal, medical or compliance matters. To the extent permitted by law, the site's owner is not liable for losses arising from inaccurate transcripts or summaries."
+    },
+    {
+      "id": "changes",
+      "title": "Changes and paid plans",
+      "body": "The tool is free today. Paid plans described on the pricing page are not on sale yet; if they launch, their terms will be added here before any billing starts. These terms may be updated; the date of the current version is the date shown at the bottom of this page."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Terms of Service",
+    "author": {
+      "@type": "Organization",
+      "name": "AI Meeting Notetaker"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "AI Meeting Notetaker"
+    },
+    "url": "https://site.example/terms/"
+  }
+}

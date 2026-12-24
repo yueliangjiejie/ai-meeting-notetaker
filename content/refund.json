@@ -1,0 +1,44 @@
+{
+  "title": "Refund policy – AI Meeting Notetaker",
+  "description": "Nothing is billed today: the notetaker is free and paid plans have no checkout yet. Refund terms for future paid plans will be published here before billing starts.",
+  "h1": "Refund policy",
+  "heroText": "There is nothing to refund today. The tool is free, there is no checkout and no card is taken anywhere on this site. When a paid plan launches, this page will carry its refund and cancellation terms before billing opens.",
+  "ctas": [
+    {
+      "label": "See what is free today",
+      "href": "/pricing/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "no-payments-today",
+      "title": "No payments today",
+      "body": "The site cannot charge anyone: no payment form exists. If you ever see a page claiming to sell an AI Meeting Notetaker plan today, it is not this site. Billing questions will become possible only after a paid plan goes on sale."
+    },
+    {
+      "id": "when-plans-launch",
+      "title": "When paid plans launch",
+      "body": "Before the first paid plan accepts payment, its refund window, cancellation method and what happens to unused minutes will be written here and linked from the pricing page. The tool keeps existing transcripts usable and the free tier working when a subscription lapses or is cancelled."
+    },
+    {
+      "id": "questions",
+      "title": "Questions",
+      "body": "If something on this site looks wrong, use the message form on the contact page and describe what you saw, including the page address. One person reads every message."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Refund policy",
+    "author": {
+      "@type": "Organization",
+      "name": "AI Meeting Notetaker"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "AI Meeting Notetaker"
+    },
+    "url": "https://site.example/refund/"
+  }
+}
