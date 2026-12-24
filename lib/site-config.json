@@ -210,12 +210,27 @@
       "copyContractRef": "copy:fd4e9cc4c4e376b1535a0d29f790489ed6d756fa09c6fc7de76d41eb83895b5c",
       "verdict": "not_applicable",
       "lastModified": "2026-12-24"
+    },
+    {
+      "path": "/ai-recorder-note-taker/",
+      "contentKey": "ai-recorder-note-taker",
+      "role": "tool_adjacent",
+      "title": "AI Recorder Note Taker – Record Audio, Get Speaker Notes",
+      "description": "Record audio in your browser and get speaker-labeled notes and action items. On-device transcription, no sign-up, and your recording never leaves your browser.",
+      "index": true,
+      "navLabel": "Recorder Note Taker",
+      "lastModified": "2026-12-24",
+      "canonical": "/ai-recorder-note-taker/"
     }
   ],
   "nav": [
     {
       "label": "Notetaker",
       "href": "/"
+    },
+    {
+      "label": "Recorder Note Taker",
+      "href": "/ai-recorder-note-taker/"
     },
     {
       "label": "Pricing",
@@ -959,6 +974,10 @@
         {
           "label": "AI Meeting Notetaker",
           "href": "/"
+        },
+        {
+          "label": "Recorder Note Taker",
+          "href": "/ai-recorder-note-taker/"
         },
         {
           "label": "Pricing",

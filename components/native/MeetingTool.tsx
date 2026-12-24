@@ -29,7 +29,7 @@ type Phase = "idle" | "need" | "recording" | "saving" | "working" | "done" | "er
 const KEY_STORAGE = "meeting-openai-key";
 const WAVE_BARS = 48;
 
-export function MeetingTool({ strings: s }: { strings: UiStrings }) {
+export function MeetingTool({ strings: s, initialMode = "upload" }: { strings: UiStrings; initialMode?: "upload" | "record" }) {
   const [file, setFile] = useState<File | null>(null);
   const [phase, setPhase] = useState<Phase>("idle");
   const [result, setResult] = useState<TranscriptionResult | null>(null);
@@ -40,7 +40,7 @@ export function MeetingTool({ strings: s }: { strings: UiStrings }) {
   const [peaks, setPeaks] = useState<number[]>([]);
   const [download, setDownload] = useState<{ pct: number; loadedMb: number; totalMb: number } | null>(null);
   const [dragOver, setDragOver] = useState(false);
-  const [mode, setMode] = useState<"upload" | "record">("upload");
+  const [mode, setMode] = useState<"upload" | "record">(initialMode);
   const [recordedSeconds, setRecordedSeconds] = useState(0);
   const [speakers, setSpeakers] = useState(true);
   const [openaiKey, setOpenaiKey] = useState("");

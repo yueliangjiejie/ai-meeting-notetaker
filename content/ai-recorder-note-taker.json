@@ -1,0 +1,78 @@
+{
+  "title": "AI Recorder Note Taker – Record Audio, Get Speaker Notes",
+  "description": "Record audio in your browser and get speaker-labeled notes and action items. On-device transcription, no sign-up, and your recording never leaves your browser.",
+  "h1": "AI Recorder Note Taker: Record Audio in Your Browser, Get Speaker-Labeled Notes",
+  "heroText": "This page is the notetaker set up for the moment you have no file yet: press record, hold your meeting or capture the room, and the same engine behind the home page turns the audio into a speaker-labeled transcript, notes and action items — with the recording never leaving your browser. If you already have a recording saved as a file, the home tool takes uploads too.",
+  "ctas": [
+    {
+      "label": "Upload a recording instead",
+      "href": "/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "recorder",
+      "title": "Record straight in the browser",
+      "body": "The tool below is the site's notetaker, preset for a record-first run. Instead of starting from an uploaded file, you capture audio live: grant microphone permission, press the record control, and your meeting is taken in from this tab. Nothing is installed, no account is asked for, and the capture behaves exactly as the record control on the home page does — because it is the same tool, opened on the flow this page is for."
+    },
+    {
+      "id": "how-it-works",
+      "title": "What happens when you record",
+      "body": "Three steps, all on your device, in this order:",
+      "items": [
+        {
+          "title": "1. Record in the browser",
+          "body": "Press record and let the meeting run. The audio is captured in this tab and held in your browser's memory — there is no upload step anywhere in the flow."
+        },
+        {
+          "title": "2. On-device transcription labels the speakers",
+          "body": "When you stop recording, transcription runs on your own hardware and produces a transcript with speaker labels, so the notes show who said what without you typing a name."
+        },
+        {
+          "title": "3. Notes and action items come from the same run",
+          "body": "From that same labeled transcript, the tool assembles meeting notes and pulls out action items — one run, one output set, ready to share or keep working with."
+        }
+      ]
+    },
+    {
+      "id": "what-the-free-run-gives",
+      "title": "What a free run gives you — stated plainly",
+      "body": "You can record, transcribe and export without signing up or paying anything. Two details are worth knowing before you start. First, action items are rule-based and are labeled simplified in the output: the tool flags likely commitments from the text itself, and an AI-written summary is available only if you add your own OpenAI API key, which is saved in your browser alone and used from there. Second, the tool is honest about empty input: if a recording comes out silent or contains no speech, you get a clear \"No speech detected\" result — never fabricated gibberish dressed up as notes."
+    },
+    {
+      "id": "export",
+      "title": "Send the notes where you work",
+      "body": "Two export paths, both under your control. Paste a Slack incoming webhook URL and the notes go straight to the channel of your choosing — no Slack app to install, just your own webhook. Or copy the transcript as a ready-made ChatGPT prompt and keep asking questions about the meeting in your own ChatGPT window."
+    },
+    {
+      "id": "privacy",
+      "title": "Your recording never leaves your browser",
+      "body": "This is the promise the whole site runs on, unchanged on this page: the recording never leaves your browser. Transcription happens on your device, there is no account to create, and no audio is uploaded to us — because there is nowhere for it to go. You can close the tab at any point and nothing remains on a server, because there was never a server in the loop."
+    },
+    {
+      "id": "start-recording",
+      "title": "Ready when your meeting is",
+      "body": "The recorder is set up and waiting at the top of this page. Record audio now and get speaker-labeled notes and action items from the same run.",
+      "items": [
+        {
+          "title": "Record your next meeting",
+          "body": "Scroll to the recorder at the top of this page and press record — your audio stays in the browser from capture to notes."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is this different from uploading a meeting recording I already have?",
+      "answer": "Yes — that is the whole point of this page. Here you record audio live in the browser and the notes come from that capture. If your meeting already exists as a saved file, the home page tool is built for exactly that: it accepts an uploaded recording and runs the same on-device transcription and labeled notes on it. Start from the home tool when you have a file; start here when you don't."
+    },
+    {
+      "question": "Do I need to install anything or create an account to record here?",
+      "answer": "No. The recorder runs in this browser tab and asks only for microphone permission when you press record. There is no sign-up at any point in the flow."
+    },
+    {
+      "question": "Where can I see what the free run includes versus later upgrades?",
+      "answer": "The pricing page explains the free entry in detail, including what stays free and how your own API key fits in, without asking for any payment today."
+    }
+  ]
+}

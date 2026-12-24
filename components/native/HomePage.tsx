@@ -39,9 +39,15 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
                 title={section.title}
                 line={inline(section.body)}
                 action={
-                  closingCta ? (
-                    <a className="ss-primary" href="#transcriber">{closingCta.label}</a>
-                  ) : undefined
+                  <>
+                    {closingCta ? (
+                      <a className="ss-primary" href="#transcriber">{closingCta.label}</a>
+                    ) : null}
+                    <a className="ss-secondary" href="/ai-recorder-note-taker/">
+                      {config.routes.find((candidate) => candidate.path === "/ai-recorder-note-taker/")?.navLabel ??
+                        "Recorder Note Taker"}
+                    </a>
+                  </>
                 }
               />
             );

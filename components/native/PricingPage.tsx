@@ -68,6 +68,10 @@ function plansSection(section: PageSection, content: PageContent, strings: UiStr
       {section.body ? <p>{inline(section.body)}</p> : null}
       <PlanCards items={items} cta={content.ctas?.[0]} strings={strings} />
       {yearlyNote(items)}
+      <p className="hint">
+        Recording a live meeting instead of working from a file? The{" "}
+        <a href="/ai-recorder-note-taker/">recorder note taker</a> opens the same tool with capture first.
+      </p>
     </Section>
   );
 }
