@@ -10,7 +10,14 @@ import { format, type UiStrings } from "@/lib/ui-strings";
 
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-export function WaitlistForm({ strings: s }: { strings: UiStrings }) {
+export function WaitlistForm({
+  strings: s,
+  inputId = "waitlist-email",
+}: {
+  strings: UiStrings;
+  /** Each paid card carries its own form; give each a distinct id. */
+  inputId?: string;
+}) {
   const [email, setEmail] = useState("");
   const [error, setError] = useState<string | null>(null);
   const [sending, setSending] = useState(false);
@@ -55,10 +62,10 @@ export function WaitlistForm({ strings: s }: { strings: UiStrings }) {
   return (
     <form className="waitlist-form" data-shipsite-waitlist onSubmit={submit} noValidate>
       <div className="waitlist-row">
-        <label className="label" htmlFor="waitlist-email">{s.contactEmail}</label>
+        <label className="label" htmlFor={inputId}>{s.contactEmail}</label>
         <div className="waitlist-controls">
           <input
-            id="waitlist-email"
+            id={inputId}
             className="field"
             type="email"
             name="email"
@@ -67,7 +74,7 @@ export function WaitlistForm({ strings: s }: { strings: UiStrings }) {
             placeholder="you@work.com"
             value={email}
             aria-invalid={error ? true : undefined}
-            aria-describedby={error ? "waitlist-email-error" : "waitlist-status"}
+            aria-describedby={error ? `${inputId}-error` : `${inputId}-status`}
             onChange={(event) => setEmail(event.target.value)}
           />
           <button className="btn btn-primary" type="submit" data-busy={sending ? "true" : undefined} aria-busy={sending}>
@@ -75,9 +82,9 @@ export function WaitlistForm({ strings: s }: { strings: UiStrings }) {
           </button>
         </div>
         {error ? (
-          <p className="error-line" id="waitlist-email-error">{error}</p>
+          <p className="error-line" id={`${inputId}-error`}>{error}</p>
         ) : null}
-        <p className={status?.kind === "ok" ? "hint form-status-ok" : "error-line"} id="waitlist-status" data-shipsite-status role="status" aria-live="polite">
+        <p className={status?.kind === "ok" ? "hint form-status-ok" : "error-line"} id={`${inputId}-status`} data-shipsite-status role="status" aria-live="polite">
           {status?.text ?? ""}
         </p>
       </div>

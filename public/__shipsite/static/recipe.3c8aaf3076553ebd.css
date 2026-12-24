@@ -1,0 +1,40 @@
+:root{--background:#EFEFEC;--surface:#FFFFFF;--text:#191E23;--accent:#B3261E;--accent-deep:#96190F;--line:#6E7A64;--radius-card:14px;--radius-ctl:8px}
+ 
+.ss-primary{background:var(--accent);color:#fff;font:600 16px/1 'Familjen Grotesk','Public Sans',sans-serif;height:48px;padding:0 24px;border:0;border-radius:8px;cursor:pointer}
+.ss-primary:hover{background:var(--accent-deep)}
+.ss-primary:active{background:#7E150B}
+.ss-primary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+ 
+.ss-primary[aria-disabled="true"]{opacity:.55;cursor:not-allowed}
+.ss-primary[aria-disabled="true"]:hover{background:var(--accent)}
+ 
+.ss-secondary{background:transparent;border:0;color:var(--text);font:inherit;text-decoration:underline;text-underline-offset:3px;padding:8px 4px;min-height:24px;cursor:pointer}
+.ss-secondary:hover{color:var(--accent)}
+.ss-secondary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+ 
+.ss-input, .ss-select{background:#fff;color:var(--text);border:1.5px solid var(--line);border-radius:8px;height:48px;padding:0 14px;font:16px 'Public Sans',sans-serif}
+.ss-input::placeholder{color:#8A9095}
+.ss-input:hover,.ss-select:hover{border-color:var(--text)}
+.ss-input:focus-visible,.ss-select:focus-visible{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+ 
+.ss-select{appearance:none;padding-right:40px;background-image:none;background-repeat:no-repeat;background-position:right 14px center}
+.ss-select option{background:#fff;color:var(--text)}
+ 
+.ss-drop{border:2px dashed #A9A9A0;border-radius:8px;min-height:160px;background:#F7F7F4;display:flex;align-items:center;justify-content:center;gap:12px}
+.ss-drop:hover,.ss-drop.is-over{border-color:var(--accent);border-style:solid;background:#fff}
+.ss-drop:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+ 
+.ss-slider{appearance:none;height:6px;border-radius:3px;background:linear-gradient(var(--accent) var(--fill,0%),#D9D9D2 var(--fill,0%))}
+.ss-slider::-webkit-slider-thumb{appearance:none;width:22px;height:22px;border-radius:50%;background:var(--accent);border:2px solid #fff}
+.ss-slider:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+ 
+.record-light{width:10px;height:10px;border-radius:50%;background:var(--accent)}
+.record-light.is-live{animation:pulse 1.2s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.35}}
+@media (prefers-reduced-motion:reduce){.record-light.is-live{animation:none}}
+ 
+a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+a:hover{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+button{font:inherit;color:inherit}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}

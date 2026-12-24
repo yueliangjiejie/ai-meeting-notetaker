@@ -24,7 +24,7 @@ import { ToolResult } from "./ToolResult";
 
 const join = (...names: Array<string | false | null | undefined>) => names.filter(Boolean).join(" ");
 
-type Phase = "idle" | "recording" | "saving" | "working" | "done" | "error";
+type Phase = "idle" | "need" | "recording" | "saving" | "working" | "done" | "error";
 
 const KEY_STORAGE = "meeting-openai-key";
 const WAVE_BARS = 48;
@@ -40,6 +40,7 @@ export function MeetingTool({ strings: s }: { strings: UiStrings }) {
   const [peaks, setPeaks] = useState<number[]>([]);
   const [download, setDownload] = useState<{ pct: number; loadedMb: number; totalMb: number } | null>(null);
   const [dragOver, setDragOver] = useState(false);
+  const [mode, setMode] = useState<"upload" | "record">("upload");
   const [recordedSeconds, setRecordedSeconds] = useState(0);
   const [speakers, setSpeakers] = useState(true);
   const [openaiKey, setOpenaiKey] = useState("");
@@ -115,7 +116,17 @@ export function MeetingTool({ strings: s }: { strings: UiStrings }) {
     [s],
   );
 
+  function isMedia(file: File) {
+    if (file.type) return file.type.startsWith("audio/") || file.type.startsWith("video/");
+    return /\.(mp3|m4a|wav|webm|ogg|oga|aac|flac|mov|mp4|m4v|mkv)$/i.test(file.name);
+  }
+
   function pick(picked: File) {
+    if (!isMedia(picked)) {
+      setTabError(s.errorType);
+      setPhase("need");
+      return;
+    }
     setFile(picked);
     setResult(null);
     setSummary(null);
@@ -147,6 +158,7 @@ export function MeetingTool({ strings: s }: { strings: UiStrings }) {
         const extension = type.includes("mp4") ? "m4a" : "webm";
         const recorded = new File([blob], `browser-recording.${extension}`, { type });
         pick(recorded);
+        setMode("upload");
         setRecordedSeconds(0);
       };
       recorderRef.current = recorder;
@@ -196,7 +208,10 @@ export function MeetingTool({ strings: s }: { strings: UiStrings }) {
 
   async function transcribe() {
     if (!file) {
-      fileRef.current?.click();
+      if (phase === "need") return; // the answer naming what is needed is already showing
+      setTabError(null);
+      setResult(null);
+      setPhase("need");
       return;
     }
     if (phase === "working") return;
@@ -344,17 +359,36 @@ export function MeetingTool({ strings: s }: { strings: UiStrings }) {
         })
     : "";
 
+  const stateName =
+    phase === "working" ? "working" : phase === "done" ? "success" : phase === "need" ? "result" : phase === "error" ? "error" : "idle";
+
   return (
     <ToolFrame
       id="transcriber"
       label={s.toolAria}
-      state={phase === "working" ? "working" : phase === "done" ? "success" : phase === "error" ? "error" : "idle"}
+      state={stateName}
       error={phase === "error" && tabError ? "transcription" : undefined}
       options={optionsPanel}
       optionsLabel={s.moreOptions}
     >
-      <div className="tool-flow" data-capability="meeting-transcriber" data-operation="transcribe">
-      <div className="tool-entry">
+      <div className="tool-flow" data-capability="meeting-transcriber" data-operation="transcribe" data-state={stateName}>
+      <div className="capture-row">
+        <Field label={s.captureLabel}>
+          <select
+            className="field-select"
+            id="mode"
+            name="mode"
+            data-tool-input="mode"
+            value={mode}
+            onChange={(event) => setMode(event.target.value === "record" ? "record" : "upload")}
+          >
+            <option value="record">{s.captureRecord}</option>
+            <option value="upload">{s.captureUpload}</option>
+          </select>
+        </Field>
+      </div>
+
+      {mode === "upload" ? (
         <div
           className={join("drop-outer", dragOver && "drop-over")}
           onDragOver={(event) => {
@@ -369,14 +403,15 @@ export function MeetingTool({ strings: s }: { strings: UiStrings }) {
             if (dropped) pick(dropped);
           }}
         >
-          <Dropzone over={dragOver} file={<input ref={fileRef} type="file" name="audio" data-tool-input="audio" accept="audio/*,video/*" onChange={onPick} />} choose={file ? s.changeFile : s.chooseFile}>
+          <Dropzone over={dragOver} file={<input ref={fileRef} type="file" id="filein" name="filein" data-tool-input="filein" accept="audio/*,video/*" onChange={onPick} />} choose={file ? s.changeFile : s.chooseFile}>
             <strong className="drop-title">{file ? file.name : s.dropTitle}</strong>
             <span className="drop-hint">{file ? `${(file.size / 1048576).toFixed(1)} MB` : s.dropHint}</span>
           </Dropzone>
         </div>
+      ) : (
         <button
           type="button"
-          className={join("record-btn", file ? "record-quiet" : "record-armed", (phase === "recording" || phase === "saving") && "recording")}
+          className={join("record-btn", "record-full", (phase === "recording" || phase === "saving") && "recording")}
           onClick={phase === "recording" || phase === "saving" ? stopRecording : startRecording}
           aria-pressed={phase === "recording"}
         >
@@ -384,20 +419,39 @@ export function MeetingTool({ strings: s }: { strings: UiStrings }) {
           <span className="record-label">{phase === "saving" ? s.saveRecording : phase === "recording" ? s.recordStop : s.recordStart}</span>
           {phase === "recording" ? <span className="record-timer">{fmtClock(recordedSeconds)}</span> : null}
         </button>
-      </div>
+      )}
 
       {rangeNeeded ? rangePanel : null}
 
       <PrimaryAction
+        data-jtbd-action="transcribe"
+        data-tool-primary="true"
         data-busy={phase === "working" || undefined}
         onClick={phase === "recording" || phase === "saving" ? stopRecording : transcribe}
-        aria-disabled={!file || phase === "working"}
-        hint={!file ? s.notReadyHint : phase === "working" ? s.workingHint : undefined}
+        aria-disabled={phase === "working" || undefined}
+        data-not-ready={!file || undefined}
+        hint={phase === "working" ? s.workingHint : undefined}
       >
-        {useOpenAi && openaiKey.trim() ? s.transcribeOpenai : s.transcribe}
+        {file
+          ? useOpenAi && openaiKey.trim()
+            ? s.transcribeOpenai
+            : s.transcribe
+          : mode === "record"
+            ? s.notReadyHintRecord
+            : s.notReadyHint}
       </PrimaryAction>
 
-      {tabError ? <p className="error-line" role="alert">{tabError}</p> : null}
+      {tabError || (!file && phase !== "recording" && phase !== "saving") ? (
+        tabError ? (
+          <p className="error-line" role="alert" data-tool-output>
+            {tabError}
+          </p>
+        ) : (
+          <p className="hint" role="status" data-tool-output>
+            {mode === "record" ? s.notReadyHintRecord : s.needFile}
+          </p>
+        )
+      ) : null}
 
       {phase === "working" ? (
         <div className="tool-progress">
