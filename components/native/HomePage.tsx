@@ -10,7 +10,7 @@ import { uiStringsFor } from "@/lib/ui-strings";
 import type { NativeRouteProps } from "./registry";
 import { MeetingTool } from "./MeetingTool";
 import { TableFigure } from "./TableFigure";
-import { PipelineFigure, PrivacyFlowFigure } from "./FlowFigure";
+import { PipelineFigure, PrivacyFlowFigure, HandoffFigure, KeyFigure } from "./FlowFigure";
 
 function itemsOf(section: PageSection) {
   return section.items?.map((item) => ({ title: item.title, text: item.body })) ?? [];
@@ -56,7 +56,9 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
           if (section.id === "faq") {
             return (
               <Section key={section.id} id={section.id} title={section.title} lead={section.body}>
-                {content.faq?.length ? <Faq items={content.faq} /> : null}
+                {content.faq?.length ? <Faq items={content.faq.slice(0, 3)} /> : null}
+                {content.faq?.length ? <KeyFigure /> : null}
+                {content.faq && content.faq.length > 3 ? <Faq items={content.faq.slice(3)} /> : null}
               </Section>
             );
           }
@@ -67,6 +69,8 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
               <PipelineFigure steps={steps} />
             ) : section.id === "privacy" ? (
               <PrivacyFlowFigure />
+            ) : section.id === "limits" ? (
+              <HandoffFigure />
             ) : null;
           return (
             <Section key={section.id} id={section.id} title={section.title} lead={inline(section.body)}>

@@ -377,77 +377,54 @@ details.phone-menu[open] nav {
   border-radius: var(--radius-card);
 }
 .flow-figure > figcaption { margin: var(--sp-3) 0 0; }
-.flow-row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--sp-5);
-  margin: 0;
-  padding: 0;
-  list-style: none;
+.flow-svg {
+  display: block;
+  width: 100%;
+  height: auto;
 }
-.flow-node {
-  position: relative;
-  flex: 1 1 13rem;
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
-  padding: var(--sp-3);
-  background: #f7f7f4;
-  border: 1px solid color-mix(in srgb, var(--line) 40%, transparent);
-  border-radius: var(--radius-ctl);
+.flow-pipe-box {
+  fill: #ffffff;
+  stroke: color-mix(in srgb, var(--line) 40%, transparent);
 }
-.flow-node:not(:last-child)::after {
-  content: "\\2192";
-  position: absolute;
-  top: 50%;
-  right: -1.3rem;
-  transform: translateY(-50%);
-  color: var(--accent);
+.flow-pipe-badge { fill: var(--accent); }
+.flow-pipe-badge-text {
+  fill: #ffffff;
+  font-size: 14px;
   font-weight: 600;
 }
-@media (max-width: 47.99rem) {
-  .flow-node:not(:last-child)::after { content: none; }
-}
-.flow-index {
-  display: inline-grid;
-  place-items: center;
-  width: 1.75rem;
-  height: 1.75rem;
-  border-radius: 50%;
-  background: var(--accent);
-  color: #fff;
+.flow-pipe-label {
+  fill: var(--text);
+  font-size: 13px;
   font-weight: 600;
 }
-.flow-label { font-weight: 600; }
-.privacy-lanes {
-  display: grid;
-  gap: var(--sp-3);
-  grid-template-columns: 1fr;
+.flow-arrow {
+  stroke: var(--accent);
+  stroke-width: 2;
+  fill: none;
 }
-@media (min-width: 40rem) {
-  .privacy-lanes { grid-template-columns: 1.6fr 1fr; }
-}
+.flow-arrow-head { fill: var(--accent); }
 .flow-lane {
-  padding: var(--sp-3);
-  border: 1px solid color-mix(in srgb, var(--line) 40%, transparent);
-  border-radius: var(--radius-ctl);
+  fill: #ffffff;
+  stroke: color-mix(in srgb, var(--line) 40%, transparent);
 }
-.flow-lane-server {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  gap: 0.25rem;
-  background: #f7f7f4;
+.flow-lane-server { fill: #f7f7f4; }
+.flow-lane-name {
+  fill: var(--text);
+  font-size: 15px;
+  font-weight: 700;
 }
-.flow-lane-name { margin: 0; font-weight: 600; }
-.flow-lane-steps { list-style: none; margin: var(--sp-2) 0 0; padding: 0; }
-.flow-lane-steps li + li::before {
-  content: "\\2193";
-  color: var(--accent);
-  font-weight: 600;
-  margin-right: 0.5rem;
+.flow-lane-node {
+  fill: #f7f7f4;
+  stroke: color-mix(in srgb, var(--line) 40%, transparent);
 }
-.flow-lane-none { margin: 0; color: #5b6066; }
+.flow-lane-node-text {
+  fill: var(--text);
+  font-size: 14px;
+}
+.flow-lane-none {
+  fill: var(--text-muted);
+  font-size: 14px;
+}
 
 /* capture chooser: which way the recording arrives, then its control */
 .capture-row { margin: 0 0 var(--sp-4); }
