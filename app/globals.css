@@ -491,9 +491,6 @@ details.phone-menu[open] nav {
 .record-timer { font-variant-numeric: tabular-nums; font-size: 14px; }
 
 .record-btn.record-full { width: 100%; min-height: 88px; }
-/* One group of stacked controls, one width: the tool's primary action fills the
-   same column the record button fills, instead of sitting small beside it. */
-.tool-flow .ss-action .ss-primary { width: 100%; }
 
 @media (max-width: 759px) {
   .record-btn.record-full { min-height: 64px; }

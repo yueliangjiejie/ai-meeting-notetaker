@@ -2,18 +2,18 @@
   "title": "Circleback Alternative – Free, In-Browser Meeting Notetaker",
   "description": "A free Circleback alternative: transcribe meetings in your browser with no sign-up. Speaker-labeled notes and action items, and your audio never leaves your device.",
   "h1": "Circleback Alternative: Free In-Browser Transcription, No Sign-Up",
-  "heroText": "Circleback writes good meeting notes, but it works through an account and Circleback's cloud, and its Pro plan costs from USD 15 per seat per month. This page is the same job done differently: the transcription runs in your browser, on your own device, and it is free with no sign-up — the tool at the top of this page is live, so you can try it on a real recording right now.",
+  "heroText": "Circleback writes good meeting notes, but it works through an account and Circleback's cloud, and Circleback's Pro plan costs from USD 15 per seat per month. This page is the same job done differently: the transcription runs in your browser, on your own device, and it is free with no sign-up — the tool at the top of this page is live, so you can try it on a real recording right now.",
   "ctas": [
     {
-      "label": "Transcribe a meeting now",
-      "href": "#tool"
+      "label": "Choose a recording first",
+      "href": "#transcriber"
     }
   ],
   "sections": [
     {
       "id": "why-an-alternative",
       "title": "Why people look for a Circleback alternative",
-      "body": "Circleback is a capable notetaker: a bot or its desktop app sits in on the meeting, the notes and speaker-labeled transcript are produced in Circleback's cloud, and the product is sold per seat — Pro starts at USD 15 per seat per month on annual billing, checked on [Circleback's pricing page](https://circleback.ai/pricing) on 25 December 2026. That price and that account are exactly what sends people searching for an alternative. If what you need is the transcript, the notes and the action items — without another subscription, without handing your meeting audio to a server, and without being asked to sign up first — the tool on this page does that job for free, in your browser."
+      "body": "Circleback is a capable notetaker: a bot or its desktop app sits in on the meeting, the notes and speaker-labeled transcript are produced in Circleback's cloud, and the product is sold per seat — Circleback's Pro starts at USD 15 per seat per month on annual billing, checked on [Circleback's pricing page](https://circleback.ai/pricing) on 25 December 2026. That price and that account are exactly what sends people searching for an alternative. If what you need is the transcript, the notes and the action items — without another subscription, without handing your meeting audio to a server, and without being asked to sign up first — the tool on this page does that job for free, in your browser."
     },
     {
       "id": "comparison",
@@ -111,7 +111,7 @@
     },
     {
       "question": "Does this site have a paid plan to compare with Circleback's Pro?",
-      "answer": "Nothing on this page changes what this site sells: today there is no payment step at all, and any later plan would appear on the pricing page as a clearly labeled coming-soon entry, never as a gate in front of the tool."
+      "answer": "Two different products both call their paid tier Pro, and the two prices are not the same fact. The USD 15 per seat per month quoted on this page is Circleback's Pro, their cloud subscription, per their own pricing page. This site's own Pro is a different product at its own price and monthly minutes, listed on the pricing page as a clearly labeled coming-soon entry — and today there is no payment step anywhere on this site, never a gate in front of the tool."
     },
     {
       "question": "Can I try the tool without giving anything away?",

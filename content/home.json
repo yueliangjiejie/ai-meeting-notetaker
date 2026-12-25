@@ -117,7 +117,7 @@
         },
         {
           "title": "Where your OpenAI API key goes",
-          "body": "Into your browser's local storage only, and from your browser directly to OpenAI when you ask for AI-written notes. The site never handles it."
+          "body": "Into your browser's local storage only, and from your browser directly to OpenAI when you ask for AI-written notes. You can delete the key from your browser's stored site data whenever you want."
         },
         {
           "title": "What you should still do",

@@ -1,9 +1,9 @@
 // /ai-recorder-note-taker/ — the record-first landing: the same console as the
 // home page, opened in its record mode, then this page's copy in
 // content/ai-recorder-note-taker.json's own order. Nothing sits above the tool
-// but the headline; the last section walks the visitor back to the recorder at
-// the top, and its action hands readers who already hold a file to the
-// upload-first home tool. Pricing stays one quiet link away below the FAQ.
+// but the headline; the page closes on its closing section, whose action walks
+// the visitor back up to the recorder on this same page. Pricing stays one
+// quiet link away below the FAQ.
 
 import { Closing, Faq, HeroTool, Points, Section, inline } from "@/components/Layout";
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
@@ -24,6 +24,7 @@ function stepsOf(section: PageSection) {
 export function RecorderNoteTakerPage({ route, content, config }: NativeRouteProps) {
   const strings = uiStringsFor(config.language);
   const closingCta = content.ctas?.[0];
+  const closingSection = content.sections?.find((section) => section.id === "start-recording");
   return (
     <>
       <SiteHeader route={route} config={config} />
@@ -33,21 +34,7 @@ export function RecorderNoteTakerPage({ route, content, config }: NativeRoutePro
         </HeroTool>
 
         {content.sections.map((section) => {
-          if (section.id === "start-recording") {
-            return (
-              <Closing
-                key={section.id}
-                id={section.id}
-                title={section.title}
-                line={inline(section.body)}
-                action={
-                  closingCta ? (
-                    <a className="ss-primary" href={closingCta.href}>{closingCta.label}</a>
-                  ) : undefined
-                }
-              />
-            );
-          }
+          if (section.id === "start-recording") return null;
           const steps = stepsOf(section);
           const items = itemsOf(section);
           return (
@@ -66,6 +53,19 @@ export function RecorderNoteTakerPage({ route, content, config }: NativeRoutePro
               Related: <a href="/">AI Meeting Notetaker</a> · <a href="/pricing/">Pricing</a>
             </p>
           </Section>
+        ) : null}
+
+        {closingSection ? (
+          <Closing
+            id={closingSection.id}
+            title={closingSection.title}
+            line={inline(closingSection.body)}
+            action={
+              closingCta ? (
+                <a className="ss-primary" href={closingCta.href}>{closingCta.label}</a>
+              ) : undefined
+            }
+          />
         ) : null}
       </main>
       <SiteFooter config={config} />

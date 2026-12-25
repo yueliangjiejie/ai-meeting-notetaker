@@ -24,6 +24,7 @@ function stepsOf(section: PageSection) {
 export function CirclebackAlternativePage({ route, content, config }: NativeRouteProps) {
   const strings = uiStringsFor(config.language);
   const closingCta = content.ctas?.[0];
+  const closingSection = content.sections?.find((section) => section.id === "start-transcribing");
   return (
     <>
       <SiteHeader route={route} config={config} />
@@ -33,21 +34,7 @@ export function CirclebackAlternativePage({ route, content, config }: NativeRout
         </HeroTool>
 
         {content.sections.map((section) => {
-          if (section.id === "start-transcribing") {
-            return (
-              <Closing
-                key={section.id}
-                id={section.id}
-                title={section.title}
-                line={inline(section.body)}
-                action={
-                  closingCta ? (
-                    <a className="ss-primary" href={closingCta.href}>{closingCta.label}</a>
-                  ) : undefined
-                }
-              />
-            );
-          }
+          if (section.id === "start-transcribing") return null;
           const steps = stepsOf(section);
           const items = itemsOf(section);
           return (
@@ -66,6 +53,19 @@ export function CirclebackAlternativePage({ route, content, config }: NativeRout
               Related: <a href="/">AI Meeting Notetaker</a> · <a href="/pricing/">Pricing</a>
             </p>
           </Section>
+        ) : null}
+
+        {closingSection ? (
+          <Closing
+            id={closingSection.id}
+            title={closingSection.title}
+            line={inline(closingSection.body)}
+            action={
+              closingCta ? (
+                <a className="ss-primary" href={closingCta.href}>{closingCta.label}</a>
+              ) : undefined
+            }
+          />
         ) : null}
       </main>
       <SiteFooter config={config} />

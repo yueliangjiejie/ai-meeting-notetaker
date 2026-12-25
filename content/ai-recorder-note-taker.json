@@ -5,8 +5,8 @@
   "heroText": "This page is the notetaker set up for the moment you have no file yet: press record, hold your meeting or capture the room, and the same engine behind the home page turns the audio into a speaker-labeled transcript, notes and action items — with the recording never leaving your browser. If you already have a recording saved as a file, the home tool takes uploads too.",
   "ctas": [
     {
-      "label": "Upload a recording instead",
-      "href": "/"
+      "label": "Record a meeting first",
+      "href": "#transcriber"
     }
   ],
   "sections": [
