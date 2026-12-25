@@ -9,6 +9,7 @@ import { ContactPage } from "./ContactPage";
 import { CookiesPage } from "./CookiesPage";
 import { PricingPage } from "./PricingPage";
 import { RecorderNoteTakerPage } from "./RecorderNoteTakerPage";
+import { CirclebackAlternativePage } from "./CirclebackAlternativePage";
 import { PrivacyPage } from "./PrivacyPage";
 import { RefundPage } from "./RefundPage";
 import { TermsPage } from "./TermsPage";
@@ -26,6 +27,7 @@ export type NativeRouteProps = {
 export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/": HomePage,
   "/ai-recorder-note-taker/": RecorderNoteTakerPage,
+  "/circleback-alternative/": CirclebackAlternativePage,
   "/contact/": ContactPage,
   "/cookies/": CookiesPage,
   "/pricing/": PricingPage,

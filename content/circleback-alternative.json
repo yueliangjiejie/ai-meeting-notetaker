@@ -1,0 +1,125 @@
+{
+  "title": "Circleback Alternative – Free, In-Browser Meeting Notetaker",
+  "description": "A free Circleback alternative: transcribe meetings in your browser with no sign-up. Speaker-labeled notes and action items, and your audio never leaves your device.",
+  "h1": "Circleback Alternative: Free In-Browser Transcription, No Sign-Up",
+  "heroText": "Circleback writes good meeting notes, but it works through an account and Circleback's cloud, and its Pro plan costs from USD 15 per seat per month. This page is the same job done differently: the transcription runs in your browser, on your own device, and it is free with no sign-up — the tool at the top of this page is live, so you can try it on a real recording right now.",
+  "ctas": [
+    {
+      "label": "Transcribe a meeting now",
+      "href": "#tool"
+    }
+  ],
+  "sections": [
+    {
+      "id": "why-an-alternative",
+      "title": "Why people look for a Circleback alternative",
+      "body": "Circleback is a capable notetaker: a bot or its desktop app sits in on the meeting, the notes and speaker-labeled transcript are produced in Circleback's cloud, and the product is sold per seat — Pro starts at USD 15 per seat per month on annual billing, checked on [Circleback's pricing page](https://circleback.ai/pricing) on 25 December 2026. That price and that account are exactly what sends people searching for an alternative. If what you need is the transcript, the notes and the action items — without another subscription, without handing your meeting audio to a server, and without being asked to sign up first — the tool on this page does that job for free, in your browser."
+    },
+    {
+      "id": "comparison",
+      "title": "Circleback and this site, side by side",
+      "body": "The facts below were checked against [Circleback's pricing page](https://circleback.ai/pricing) on 25 December 2026. Only the competitor's own published plans are quoted — nothing on this page changes what this site charges, because today it charges nothing.",
+      "table": {
+        "caption": "Circleback (as published by Circleback) beside this site",
+        "columns": ["", "Circleback", "This site"],
+        "rows": [
+          {
+            "recordKey": "price",
+            "cells": ["Price", "Free plan; Pro from USD 15 per seat per month (annual billing)", "Free — every core run, no account and no payment"]
+          },
+          {
+            "recordKey": "signup",
+            "cells": ["Sign-up", "An account is required to use it", "None — open the page and use the tool"]
+          },
+          {
+            "recordKey": "runs-where",
+            "cells": ["Where transcription runs", "In Circleback's cloud", "In your browser, on your own device"]
+          },
+          {
+            "recordKey": "audio-where",
+            "cells": ["Where your audio goes", "Uploaded to Circleback's servers", "Nowhere — the recording never leaves your browser"]
+          },
+          {
+            "recordKey": "speakers",
+            "cells": ["Speaker labels", "Yes", "Yes, from the same transcription run"]
+          },
+          {
+            "recordKey": "actions",
+            "cells": ["Action items", "Yes, AI-written", "Yes — rule-based, labeled simplified in the output"]
+          },
+          {
+            "recordKey": "history",
+            "cells": ["Meeting history", "30 days on the Free plan; recording storage for 1 year on Pro", "Stays with you — export the transcript and keep it as long as you like"]
+          }
+        ],
+        "lastCheckedAt": "2026-12-25"
+      }
+    },
+    {
+      "id": "workflow",
+      "title": "How the workflows differ",
+      "body": "Both products end at the same place — labeled transcript, notes, action items. The path there is different in kind:",
+      "steps": [
+        {
+          "title": "Circleback: bot, app, account, cloud",
+          "body": "You create an account, connect your calendar, and a bot joins the online meeting — or their bot-free desktop app captures it. The audio goes to Circleback's cloud and the notes come back there, inside your paid plan's limits."
+        },
+        {
+          "title": "This site: file or record, then the browser does the rest",
+          "body": "You open the tool on this page, pick a saved recording or press record, and the transcription runs on your own hardware in this tab. There is no account step and no upload step anywhere in the flow."
+        },
+        {
+          "title": "Same output, held by you",
+          "body": "You get a speaker-labeled transcript with notes and action items, ready to copy, download or send to a Slack webhook you paste yourself — the artifacts live on your machine, not in someone else's meeting history."
+        }
+      ]
+    },
+    {
+      "id": "privacy",
+      "title": "Privacy: the biggest difference",
+      "body": "With Circleback, your meeting audio is processed on their servers — that is how their workflow is built, and their plans are priced around storing that history for you. Here the promise is the opposite: the recording never leaves your browser. Transcription happens on your device, there is no account to create, and no audio is uploaded to us — because there is nowhere for it to go. Close the tab and nothing remains on a server, because there was never a server in the loop. If your compliance rules or your meeting's contents make sending audio to a third party a non-starter, this is the difference that decides it."
+    },
+    {
+      "id": "try-it-here",
+      "title": "Try it on this page",
+      "body": "The tool is not a screenshot or a demo video — it is the full notetaker, live at the top of this page, in the same state a visitor to the home page gets. Two details worth knowing before your first run: the transcription model is downloaded to your browser once and then runs locally, and if a recording comes out silent or holds no speech, you get a clear \"No speech detected\" result — never fabricated notes.",
+      "items": [
+        {
+          "title": "Already have the recording?",
+          "body": "Drop the file into the tool at the top of this page — it accepts an uploaded recording and runs the same on-device transcription on it."
+        },
+        {
+          "title": "Meeting has not happened yet?",
+          "body": "Switch the tool to its record tab, grant microphone permission, and capture the meeting live — same engine, same output."
+        }
+      ]
+    },
+    {
+      "id": "start-transcribing",
+      "title": "Start with your own meeting",
+      "body": "The transcription tool is at the top of this page, free and without a sign-up. Pick a recording, run it, and keep the notes."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What does Circleback cost, exactly?",
+      "answer": "Per [Circleback's pricing page](https://circleback.ai/pricing), checked 25 December 2026: a Free plan at $0 per seat per month with AI meeting notes, speaker-labeled transcripts and a 30-day meeting and recording history, and a Pro plan from USD 15 per seat per month on annual billing that extends the history and adds integrations and custom AI insights. This page quotes their published prices only; it does not speak for them."
+    },
+    {
+      "question": "Is this site really free, if Circleback charges per seat?",
+      "answer": "Yes. The transcription runs on your own device, so every core run is free — there is no meter, no account, and no card. The pricing page states plainly what is free and what may come later; nothing asks you for a payment today."
+    },
+    {
+      "question": "Does this site have a paid plan to compare with Circleback's Pro?",
+      "answer": "Nothing on this page changes what this site sells: today there is no payment step at all, and any later plan would appear on the pricing page as a clearly labeled coming-soon entry, never as a gate in front of the tool."
+    },
+    {
+      "question": "Can I try the tool without giving anything away?",
+      "answer": "Yes — that is the point of the tool at the top of this page. Pick any recording you already hold and run it: the audio is processed in your browser and never uploaded, so trying it costs you nothing and exposes nothing."
+    },
+    {
+      "question": "Where can I see what the free run includes versus later upgrades?",
+      "answer": "The pricing page explains the free entry in detail, including what stays free and how your own OpenAI API key fits in for AI summaries, without asking for any payment today."
+    }
+  ]
+}

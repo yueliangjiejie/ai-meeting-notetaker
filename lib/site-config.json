@@ -221,6 +221,42 @@
       "navLabel": "Recorder Note Taker",
       "lastModified": "2026-12-24",
       "canonical": "/ai-recorder-note-taker/"
+    },
+    {
+      "path": "/circleback-alternative/",
+      "contentKey": "circleback-alternative",
+      "role": "tool_adjacent",
+      "routeArchetype": "tool_adjacent",
+      "title": "Circleback Alternative – Free, In-Browser Meeting Notetaker",
+      "description": "A free Circleback alternative: transcribe meetings in your browser with no sign-up. Speaker-labeled notes and action items, and your audio never leaves your device.",
+      "index": true,
+      "navLabel": "Circleback alternative",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/circleback-alternative/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-25",
+      "canonical": "/circleback-alternative/"
     }
   ],
   "nav": [
@@ -231,6 +267,10 @@
     {
       "label": "Recorder Note Taker",
       "href": "/ai-recorder-note-taker/"
+    },
+    {
+      "label": "Circleback alternative",
+      "href": "/circleback-alternative/"
     },
     {
       "label": "Pricing",
