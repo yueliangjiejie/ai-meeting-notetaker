@@ -13,7 +13,7 @@
     {
       "id": "recorder",
       "title": "Record straight in the browser",
-      "body": "The tool below is the site's notetaker, preset for a record-first run. Instead of starting from an uploaded file, you capture audio live: grant microphone permission, press the record control, and your meeting is taken in from this tab. Nothing is installed, no account is asked for, and the capture behaves exactly as the record control on the home page does — because it is the same tool, opened on the flow this page is for."
+      "body": "The tool below is the site's notetaker, preset for a record-first run. Instead of starting from an uploaded file, you capture audio live: grant microphone permission, press the record control, and your meeting is taken in from this tab. Nothing is installed, no account is asked for, and the capture behaves exactly as the record control on the home page does — because it is the same tool, opened on the flow this page is for. Already holding a meeting recording instead? The guide [How to transcribe a meeting recording](/guides/transcribe-meeting-recording/) walks a real file through this same tool, step by step."
     },
     {
       "id": "how-it-works",

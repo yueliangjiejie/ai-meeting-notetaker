@@ -21,35 +21,67 @@
       "body": "The facts below were checked against [Circleback's pricing page](https://circleback.ai/pricing) on 25 December 2026. Only the competitor's own published plans are quoted — nothing on this page changes what this site charges, because today it charges nothing.",
       "table": {
         "caption": "Circleback (as published by Circleback) beside this site",
-        "columns": ["", "Circleback", "This site"],
+        "columns": [
+          "",
+          "Circleback",
+          "This site"
+        ],
         "rows": [
           {
             "recordKey": "price",
-            "cells": ["Price", "Free plan; Pro from USD 15 per seat per month (annual billing)", "Free — every core run, no account and no payment"]
+            "cells": [
+              "Price",
+              "Free plan; Pro from USD 15 per seat per month (annual billing)",
+              "Free — every core run, no account and no payment"
+            ]
           },
           {
             "recordKey": "signup",
-            "cells": ["Sign-up", "An account is required to use it", "None — open the page and use the tool"]
+            "cells": [
+              "Sign-up",
+              "An account is required to use it",
+              "None — open the page and use the tool"
+            ]
           },
           {
             "recordKey": "runs-where",
-            "cells": ["Where transcription runs", "In Circleback's cloud", "In your browser, on your own device"]
+            "cells": [
+              "Where transcription runs",
+              "In Circleback's cloud",
+              "In your browser, on your own device"
+            ]
           },
           {
             "recordKey": "audio-where",
-            "cells": ["Where your audio goes", "Uploaded to Circleback's servers", "Nowhere — the recording never leaves your browser"]
+            "cells": [
+              "Where your audio goes",
+              "Uploaded to Circleback's servers",
+              "Nowhere — the recording never leaves your browser"
+            ]
           },
           {
             "recordKey": "speakers",
-            "cells": ["Speaker labels", "Yes", "Yes, from the same transcription run"]
+            "cells": [
+              "Speaker labels",
+              "Yes",
+              "Yes, from the same transcription run"
+            ]
           },
           {
             "recordKey": "actions",
-            "cells": ["Action items", "Yes, AI-written", "Yes — rule-based, labeled simplified in the output"]
+            "cells": [
+              "Action items",
+              "Yes, AI-written",
+              "Yes — rule-based, labeled simplified in the output"
+            ]
           },
           {
             "recordKey": "history",
-            "cells": ["Meeting history", "30 days on the Free plan; recording storage for 1 year on Pro", "Stays with you — export the transcript and keep it as long as you like"]
+            "cells": [
+              "Meeting history",
+              "30 days on the Free plan; recording storage for 1 year on Pro",
+              "Stays with you — export the transcript and keep it as long as you like"
+            ]
           }
         ],
         "lastCheckedAt": "2026-12-25"
@@ -82,7 +114,7 @@
     {
       "id": "try-it-here",
       "title": "Try it on this page",
-      "body": "The tool is not a screenshot or a demo video — it is the full notetaker, live at the top of this page, in the same state a visitor to the home page gets. Two details worth knowing before your first run: the transcription model is downloaded to your browser once and then runs locally, and if a recording comes out silent or holds no speech, you get a clear \"No speech detected\" result — never fabricated notes.",
+      "body": "The tool is not a screenshot or a demo video — it is the full notetaker, live at the top of this page, in the same state a visitor to the home page gets. Two details worth knowing before your first run: the transcription model is downloaded to your browser once and then runs locally, and if a recording comes out silent or holds no speech, you get a clear \"No speech detected\" result — never fabricated notes. New to the flow? [How to transcribe a meeting recording](/guides/transcribe-meeting-recording/) shows a full recording worked through this same tool, step by step.",
       "items": [
         {
           "title": "Already have the recording?",

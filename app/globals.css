@@ -722,6 +722,11 @@ body :where(.ss-faq-item, main details:not([class], .ss-tool details)) { border-
 .legal-body p, .legal-body li { color: var(--text); font-size: 15.5px; max-width: var(--measure); }
 .legal-body ul { padding-left: 1.2em; display: grid; gap: var(--sp-2); margin: 0; }
 .legal-body ul li::marker { color: var(--text-muted); }
+/* one item subsection, shared by the legal pages and the guide page */
+.legal-item { display: grid; gap: var(--sp-3); }
+.legal-item p, .legal-item li { max-width: var(--measure); }
+.legal-item ul { padding-left: 1.2em; display: grid; gap: var(--sp-2); margin: 0; }
+.legal-item ul li::marker { color: var(--text-muted); }
 
 /* ---- tables ---- */
 .table-wrap { overflow-x: auto; }

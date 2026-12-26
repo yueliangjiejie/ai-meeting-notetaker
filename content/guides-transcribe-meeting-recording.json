@@ -1,0 +1,141 @@
+{
+  "title": "How to Transcribe a Meeting Recording (Free, In-Browser)",
+  "description": "Turn a meeting recording into readable text with speaker labels and action items. Upload or record in the browser, transcribe on-device, no account needed.",
+  "h1": "How to Transcribe a Meeting Recording",
+  "heroText": "To transcribe a meeting recording, open the free notetaker on this site, drop in your audio or video file (or record straight in the browser) and wait a few minutes. The transcription runs on your own device — the audio never leaves your browser — and you get a speaker-labeled transcript, a short summary and action items you can copy or export. No account, no upload, nothing to install.",
+  "ctas": [
+    {
+      "label": "Transcribe your recording now",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See how the tool works",
+      "href": "/#how-it-works"
+    }
+  ],
+  "sections": [
+    {
+      "id": "try-it",
+      "title": "Try it while you read",
+      "body": "Everything this guide describes happens in [the notetaker](/). If the recording is already in front of you, open the tool, choose your file and follow along — the rest of this page walks through each screen in the order the tool shows it."
+    },
+    {
+      "id": "worked-example",
+      "title": "What the output looks like: a 12-minute team sync",
+      "body": "The clearest way to show how to turn a meeting recording to text is to show a before and after. The tool ships with a real sample recording — a 12-minute weekly sync, four speakers, with a stretch of crosstalk around minute eight — so you can run it yourself before trusting it with your own meeting.",
+      "items": [
+        {
+          "title": "Before: the raw file",
+          "body": "One audio file, no labels, no structure: `weekly-sync.mp3`, 12 minutes, four people talking over a shared screen. If you re-listened to pull out commitments, you would scrub through the whole thing and still risk missing one."
+        },
+        {
+          "title": "After: the transcript",
+          "body": "Every turn gets a speaker label and a timestamp, and the text stays editable in place:\n\n**Speaker 1 (00:00):** Okay, let's start. The beta invite list went out yesterday.\n\n**Speaker 2 (00:22):** Got it. Two customers already replied with setup questions.\n\n**Speaker 3 (01:05):** I can take those today so they don't sit over the weekend.\n\n**Speaker 1 (09:40):** So we're agreed — Dana drafts the recap, Raj confirms the pricing page copy by Friday."
+        },
+        {
+          "title": "After: the summary and action items",
+          "body": "Above the transcript sits a short summary — *the team reviewed the beta invite rollout, agreed to route customer setup questions to support, and set two follow-ups for Friday* — and underneath, the extracted action items:\n\n- Dana drafts the recap email\n- Raj confirms the pricing page copy\n\nThese action items are marked **simplified** in the tool because they are pulled out by rules rather than by an AI model. If you want the summary written with owners and due dates reasoned out, that upgrade exists too — the next sections cover both."
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "title": "How to transcribe a meeting recording, step by step",
+      "body": "This is the meeting transcription how-to in the order the tool presents it. Four steps, no setup screens in between.",
+      "items": [
+        {
+          "title": "Step 1 — Choose the recording",
+          "body": "Either pick a meeting recording file from your device — audio or video both work — or record straight into the browser if the meeting hasn't happened yet. To convert a meeting recording to text from Zoom, Meet or Teams, download the recording the platform gives you and drop that file in; the whole file goes through transcription, no trimming or converting needed first."
+        },
+        {
+          "title": "Step 2 — Let it process on your device",
+          "body": "The tool loads its transcription model in your browser and runs it locally. Processing time follows your recording's length and your machine's speed, so a 12-minute sync takes a few minutes. Close nothing — the tab is doing the work. If you want the technical detail of what runs and where, [how it works](/#how-it-works) covers it."
+        },
+        {
+          "title": "Step 3 — Read the transcript",
+          "body": "When processing finishes, the transcript appears with speaker labels and timestamps, and every line stays editable — fix a name or a mangled product term right where it sits. Each turn is labeled by turn order rather than face recognition, so labels read Speaker 1, Speaker 2 and so on; you rename them to real names in one click per line."
+        },
+        {
+          "title": "Step 4 — Check the summary and actions, then take the text out",
+          "body": "The summary and action items sit above the transcript. Scan them against the transcript — that check is what separates a recap you can circulate from one you have to apologize for. Then copy the transcript or notes, post them to Slack, or hand them to ChatGPT. The next sections cover exactly what each part gives you and how to get it out."
+        }
+      ]
+    },
+    {
+      "id": "labels-summary-actions",
+      "title": "Speaker labels, summary and action items",
+      "body": "Three outputs come out of every run, and they differ in how they are made. Knowing which is which tells you how much to trust each one.",
+      "items": [
+        {
+          "title": "Speaker labels",
+          "body": "Each turn in the transcript carries a label and a timestamp. Labels are assigned per speaking turn, so if two people talk over each other, the crosstalk lands under whichever turn the model attributed it to — worth a glance in a lively meeting."
+        },
+        {
+          "title": "Rule-based action items (labeled simplified)",
+          "body": "Action items are extracted by rules: sentences that read like a commitment get pulled out as a list. The tool marks this list **simplified** on purpose — it catches the obvious \"I'll send it by Friday\" lines but does not reason about context. Read the list against the transcript before forwarding it."
+        },
+        {
+          "title": "The AI-written summary (your own API key)",
+          "body": "The meeting summary that names owners and due dates is written by an AI model, and it uses your own OpenAI API key — saved only in your browser, never on this site's servers. Without a key you still get the labeled transcript and the simplified action items; with one, the summary gets the reasoning layer on top."
+        }
+      ]
+    },
+    {
+      "id": "get-the-text-out",
+      "title": "Getting the text out",
+      "body": "A transcript you cannot move is just a pretty page. Three exits, all one click.",
+      "items": [
+        {
+          "title": "Copy it",
+          "body": "Copy the transcript or the summary-and-actions block as plain text and paste it wherever the recap goes — email, a doc, a ticket."
+        },
+        {
+          "title": "Post it to Slack",
+          "body": "Paste a Slack incoming webhook URL into the tool and the summary posts straight to the channel you pointed it at. No Slack app to install, no bot in your workspace — the webhook is yours, and the send happens from your browser."
+        },
+        {
+          "title": "Continue in ChatGPT",
+          "body": "Copy the notes as a ready-made ChatGPT prompt and keep asking questions in your own chat: draft the follow-up email, turn the actions into tickets, argue with the decisions. The tool hands off; the conversation stays yours."
+        }
+      ]
+    },
+    {
+      "id": "tips",
+      "title": "Fixes for the things that go wrong",
+      "body": "A few behaviors worth knowing before your first run, so nothing surprises you.",
+      "items": [
+        {
+          "title": "A silent recording comes back honest",
+          "body": "If the file has no speech in it — a muted mic, a recording that captured the room but not the call — the tool tells you plainly: **No speech detected**. You never get garbled filler text that pretends to be your meeting, so an empty result always means exactly what it says."
+        },
+        {
+          "title": "No account, and nothing to clean up",
+          "body": "There is no signup at any step, and because transcription runs on your device, the audio never leaves your browser — there is no upload bin on some server holding your recording. Close the tab when you're done and the file stays where it started: with you."
+        },
+        {
+          "title": "Mumbled audio is the main accuracy risk",
+          "body": "Clear audio transcribes well; a laptop mic across the room transcribes less well. If a line comes out wrong, edit it in place rather than re-running the whole file. For a live call with no recording yet, [the free AI recorder and note taker](/ai-recorder-note-taker/) captures the meeting and hands the same pipeline its audio."
+        },
+        {
+          "title": "When you need more than this guide",
+          "body": "If you are weighing this against a paid notetaker seat, [the Circleback comparison](/circleback-alternative/) lines up the differences fact by fact. What the tool costs is on [the pricing page](/pricing/) — short version: every step on this page runs free today."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does it transcribe meetings in languages other than English?",
+      "answer": "The tool is built for English meetings, including the range of accents you hear across the US and Southeast Asia. Meetings held in other languages are outside what it is tuned for, and results on them are not something this guide stands behind."
+    },
+    {
+      "question": "Which browser should I use?",
+      "answer": "A current Chrome or Edge gives the fastest path, because the transcription model can use your GPU. On browsers without that capability the tool falls back to a slower software path, so it still runs — it just takes longer on the same recording."
+    },
+    {
+      "question": "Will any step in this guide ever require paying?",
+      "answer": "Every step on this page — upload, transcribe, labels, simplified action items, copy, Slack and ChatGPT export — runs free today, and the tool is free as it stands. Paid plans are planned but not on sale; what they will add is laid out on the pricing page."
+    }
+  ]
+}

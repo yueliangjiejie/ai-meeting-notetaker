@@ -257,6 +257,17 @@
       "verdict": "not_applicable",
       "lastModified": "2026-12-25",
       "canonical": "/circleback-alternative/"
+    },
+    {
+      "path": "/guides/transcribe-meeting-recording/",
+      "contentKey": "guides-transcribe-meeting-recording",
+      "role": "guide",
+      "title": "How to Transcribe a Meeting Recording (Free, In-Browser)",
+      "description": "Turn a meeting recording into readable text with speaker labels and action items. Upload or record in the browser, transcribe on-device, no account needed.",
+      "index": true,
+      "navLabel": "Transcribe a meeting recording",
+      "lastModified": "2026-12-26",
+      "canonical": "/guides/transcribe-meeting-recording/"
     }
   ],
   "nav": [
@@ -271,6 +282,10 @@
     {
       "label": "Circleback alternative",
       "href": "/circleback-alternative/"
+    },
+    {
+      "label": "Transcribe a meeting recording",
+      "href": "/guides/transcribe-meeting-recording/"
     },
     {
       "label": "Pricing",

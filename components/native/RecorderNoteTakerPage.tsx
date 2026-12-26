@@ -50,7 +50,9 @@ export function RecorderNoteTakerPage({ route, content, config }: NativeRoutePro
           <Section id="faq">
             <Faq items={content.faq} />
             <p className="hint">
-              Related: <a href="/">AI Meeting Notetaker</a> · <a href="/pricing/">Pricing</a>
+              Related: <a href="/">AI Meeting Notetaker</a> ·{" "}
+              <a href="/guides/transcribe-meeting-recording/">How to transcribe a meeting recording</a> ·{" "}
+              <a href="/pricing/">Pricing</a>
             </p>
           </Section>
         ) : null}
